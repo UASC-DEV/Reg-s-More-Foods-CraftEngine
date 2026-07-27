@@ -1,0 +1,133 @@
+# Reg's More Foods - Sound Events
+sounds:
+  rmf:item.baking_pan.bake:
+    subtitle: subtitle.rmf.baking_pan.bake
+    sounds:
+      - rmf:item/baking_pan/bake_1
+      - rmf:item/baking_pan/bake_2
+  rmf:item.cutting_board.use:
+    subtitle: subtitle.rmf.cutting_board.use
+    sounds:
+      - rmf:item/cutting_board/cut_1
+      - rmf:item/cutting_board/cut_2
+      - rmf:item/cutting_board/cut_3
+      - rmf:item/cutting_board/cut_4
+  rmf:item.dog_food.eat:
+    subtitle: subtitle.rmf.dog_food.reaction
+    sounds:
+      - rmf:item/dog_food/eat
+  rmf:item.frying_pan.cook:
+    subtitle: subtitle.rmf.frying_pan.cook
+    sounds:
+      - rmf:item/frying_pan/cook_1
+      - rmf:item/frying_pan/cook_2
+  rmf:item.frying_pan.hit:
+    subtitle: subtitle.rmf.frying_pan.hit
+    sounds:
+      - name: rmf:item/frying_pan/hit_1
+        weight: 3
+      - name: rmf:item/frying_pan/hit_2
+        weight: 3
+      - name: rmf:item/frying_pan/hit_3
+        weight: 3
+      - name: rmf:item/frying_pan/hit_funny
+        weight: 1
+  rmf:item.gold_trophy.use:
+    subtitle: subtitle.rmf.gold_trophy.use
+    sounds:
+      - rmf:item/gold_trophy/use
+  rmf:item.item_crate.fail:
+    subtitle: subtitle.rmf.item_crate.fail
+    sounds:
+      - name: minecraft:item/bundle/insert_fail
+        type: event
+  rmf:item.item_crate.open:
+    subtitle: subtitle.rmf.item_crate.open
+    sounds:
+      - rmf:item/item_crate/open
+  rmf:item.item_crate.store_item:
+    subtitle: subtitle.rmf.item_crate.store_item
+    sounds:
+      - name: minecraft:block/barrel/close
+        type: event
+  rmf:item.juicer.shut:
+    subtitle: subtitle.rmf.juicer.shut
+    sounds:
+      - name: minecraft:block/decorated_pot/break1
+        type: event
+      - name: minecraft:block/decorated_pot/break2
+        type: event
+      - name: minecraft:block/decorated_pot/break3
+        type: event
+      - name: minecraft:block/decorated_pot/break4
+        type: event
+  rmf:item.juicer.squeeze:
+    subtitle: subtitle.rmf.juicer.squeeze
+    sounds:
+      - name: minecraft:block/sponge/absorb1
+        type: event
+      - name: minecraft:block/sponge/absorb2
+        type: event
+  rmf:item.mixing_bowl.empty:
+    subtitle: subtitle.rmf.mixing_bowl.empty
+    sounds:
+      - name: minecraft:step/grass1
+        type: event
+      - name: minecraft:step/grass2
+        type: event
+      - name: minecraft:step/grass3
+        type: event
+      - name: minecraft:step/grass4
+        type: event
+      - name: minecraft:step/grass5
+        type: event
+      - name: minecraft:step/grass6
+        type: event
+  rmf:item.mixing_bowl.use:
+    subtitle: subtitle.rmf.mixing_bowl.use
+    sounds:
+      - rmf:item/mixing_bowl/use1
+      - rmf:item/mixing_bowl/use2
+  rmf:item.mortar_and_pestle.use:
+    subtitle: subtitle.rmf.mortar_and_pestle.use
+    sounds:
+      - name: minecraft:block/grindstone/grindstone1
+        type: event
+      - name: minecraft:block/grindstone/grindstone2
+        type: event
+      - name: minecraft:block/grindstone/grindstone3
+        type: event
+  rmf:item.popcorn_bag.fill:
+    subtitle: subtitle.rmf.popcorn_bag.fill
+    sounds:
+      - name: minecraft:block/leaf_litter/step1
+        type: event
+      - name: minecraft:block/leaf_litter/step2
+        type: event
+      - name: minecraft:block/leaf_litter/step3
+        type: event
+      - name: minecraft:block/leaf_litter/step4
+        type: event
+      - name: minecraft:block/leaf_litter/step5
+        type: event
+      - name: minecraft:block/leaf_litter/step6
+        type: event
+  rmf:item.shaker_cup.empty:
+    subtitle: subtitle.rmf.shaker_cup.empty
+    sounds:
+      - name: minecraft:item/bucket/empty1
+        type: event
+      - name: minecraft:item/bucket/empty2
+        type: event
+      - name: minecraft:item/bucket/empty3
+        type: event
+  rmf:item.shaker_cup.shake:
+    subtitle: subtitle.rmf.shaker_cup.shake
+    sounds:
+      - rmf:item/shaker_cup/shake_1
+      - rmf:item/shaker_cup/shake_2
+      - rmf:item/shaker_cup/shake_3
+  rmf:organ_failure:
+    subtitle: subtitle.rmf.organ_failure
+    sounds:
+      - rmf:organ_failure

@@ -1,0 +1,6 @@
+# Reg's More Foods - CraftEngine Pack
+namespace: rmf
+name: "Reg's More Foods"
+author: ["regfunkid", "Dainsleif"]
+version: "1.5.1"
+description: "Adds more food items to Minecraft."

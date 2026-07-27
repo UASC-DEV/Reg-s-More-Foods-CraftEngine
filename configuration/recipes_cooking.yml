@@ -1,0 +1,404 @@
+# Reg's More Foods - Cooking Recipes
+# Auto-generated from data pack
+
+recipes:
+  rmf:blasted_fried_dragon_egg:
+    type: blasting
+    ingredient: minecraft:dragon_egg
+    category: misc
+    time: 300
+    result:
+      id: rmf:fried_dragon_egg
+      count: 1
+  rmf:blasted_gunpowder_from_charcoal:
+    type: blasting
+    ingredient: minecraft:charcoal
+    category: misc
+    time: 600
+    result:
+      id: minecraft:gunpowder
+      count: 1
+  rmf:blasted_leather:
+    type: blasting
+    ingredient: minecraft:rotten_flesh
+    category: food
+    time: 300
+    result:
+      id: minecraft:leather
+      count: 1
+  rmf:blasted_salt:
+    type: blasting
+    ingredient: rmf:water_barrel
+    category: misc
+    time: 300
+    result:
+      id: rmf:salt
+      count: 1
+  rmf:blasted_sniffer_fried_egg:
+    type: blasting
+    ingredient: minecraft:sniffer_egg
+    category: misc
+    time: 300
+    result:
+      id: rmf:fried_sniffer_egg
+      count: 1
+  rmf:campfire_bread:
+    type: campfire_cooking
+    ingredient: rmf:shaped_dough
+    category: misc
+    time: 100
+    result:
+      id: minecraft:bread
+      count: 1
+  rmf:campfire_fried_egg:
+    type: campfire_cooking
+    ingredient: minecraft:egg
+    category: misc
+    time: 100
+    result:
+      id: rmf:fried_egg
+      count: 1
+  rmf:campfire_fried_tofu:
+    type: campfire_cooking
+    ingredient: rmf:tofu
+    category: misc
+    time: 100
+    result:
+      id: rmf:fried_tofu
+      count: 1
+  rmf:campfire_hard_boiled_egg:
+    type: campfire_cooking
+    ingredient: minecraft:blue_egg
+    category: misc
+    time: 100
+    result:
+      id: rmf:hard_boiled_egg
+      count: 1
+  rmf:campfire_honeycomb_candy:
+    type: campfire_cooking
+    ingredient: minecraft:honeycomb
+    category: misc
+    time: 100
+    result:
+      id: rmf:honeycomb_candy
+      count: 1
+  rmf:campfire_roasted_carrot:
+    type: campfire_cooking
+    ingredient: minecraft:carrot
+    category: misc
+    time: 100
+    result:
+      id: rmf:roasted_carrot
+      count: 1
+  rmf:campfire_soft_boiled_egg:
+    type: campfire_cooking
+    ingredient: minecraft:brown_egg
+    category: misc
+    time: 100
+    result:
+      id: rmf:soft_boiled_egg
+      count: 1
+  rmf:smelted_bread:
+    type: smelting
+    ingredient: rmf:shaped_dough
+    category: misc
+    time: 100
+    result:
+      id: minecraft:bread
+      count: 1
+  rmf:smelted_cookbook:
+    type: smelting
+    ingredient: minecraft:writable_book
+    category: food
+    time: 100
+    result:
+      id: rmf:cookbook
+      count: 1
+  rmf:smelted_fried_egg:
+    type: smelting
+    ingredient: minecraft:egg
+    category: misc
+    time: 100
+    result:
+      id: rmf:fried_egg
+      count: 1
+  rmf:smelted_fried_tofu:
+    type: smelting
+    ingredient: rmf:tofu
+    category: misc
+    time: 100
+    result:
+      id: rmf:fried_tofu
+      count: 1
+  rmf:smelted_glass_from_soul_sand:
+    type: smelting
+    ingredient: minecraft:soul_sand
+    category: blocks
+    time: 400
+    result:
+      id: minecraft:black_stained_glass
+      count: 1
+  rmf:smelted_gunpowder_from_charcoal:
+    type: smelting
+    ingredient: minecraft:charcoal
+    category: misc
+    time: 1200
+    result:
+      id: minecraft:gunpowder
+      count: 1
+  rmf:smelted_hard_boiled_egg:
+    type: smelting
+    ingredient: minecraft:blue_egg
+    category: misc
+    time: 100
+    result:
+      id: rmf:hard_boiled_egg
+      count: 1
+  rmf:smelted_honeycomb_candy:
+    type: smelting
+    ingredient: minecraft:honeycomb
+    category: misc
+    time: 100
+    result:
+      id: rmf:honeycomb_candy
+      count: 1
+  rmf:smelted_roasted_carrot:
+    type: smelting
+    ingredient: minecraft:carrot
+    category: misc
+    time: 100
+    result:
+      id: rmf:roasted_carrot
+      count: 1
+  rmf:smelted_salt:
+    type: smelting
+    ingredient: rmf:water_barrel
+    category: misc
+    time: 800
+    result:
+      id: rmf:salt
+      count: 1
+  rmf:smelted_soft_boiled_egg:
+    type: smelting
+    ingredient: minecraft:brown_egg
+    category: misc
+    time: 100
+    result:
+      id: rmf:soft_boiled_egg
+      count: 1
+  rmf:smelted_toast:
+    type: smelting
+    ingredient: minecraft:bread
+    category: misc
+    time: 100
+    result:
+      id: rmf:toast
+      count: 1
+  rmf:smelted_zombie_jerky:
+    type: smelting
+    ingredient: minecraft:rotten_flesh
+    category: misc
+    time: 100
+    result:
+      id: rmf:zombie_jerky
+      count: 1
+  rmf:smoked_bread:
+    type: smoking
+    ingredient: rmf:shaped_dough
+    category: misc
+    time: 100
+    result:
+      id: minecraft:bread
+      count: 1
+  rmf:smoked_fried_egg:
+    type: smoking
+    ingredient: minecraft:egg
+    category: misc
+    time: 100
+    result:
+      id: rmf:fried_egg
+      count: 1
+  rmf:smoked_fried_tofu:
+    type: smoking
+    ingredient: rmf:tofu
+    category: misc
+    time: 100
+    result:
+      id: rmf:fried_tofu
+      count: 1
+  rmf:smoked_gunpowder_from_charcoal:
+    type: smoking
+    ingredient: minecraft:charcoal
+    category: misc
+    time: 1200
+    result:
+      id: minecraft:gunpowder
+      count: 1
+  rmf:smoked_hard_boiled_egg:
+    type: smoking
+    ingredient: minecraft:blue_egg
+    category: misc
+    time: 100
+    result:
+      id: rmf:hard_boiled_egg
+      count: 1
+  rmf:smoked_honeycomb_candy:
+    type: smoking
+    ingredient: minecraft:honeycomb
+    category: misc
+    time: 100
+    result:
+      id: rmf:honeycomb_candy
+      count: 1
+  rmf:smoked_roasted_carrot:
+    type: smoking
+    ingredient: minecraft:carrot
+    category: misc
+    time: 100
+    result:
+      id: rmf:roasted_carrot
+      count: 1
+  rmf:smoked_soft_boiled_egg:
+    type: smoking
+    ingredient: minecraft:brown_egg
+    category: misc
+    time: 100
+    result:
+      id: rmf:soft_boiled_egg
+      count: 1
+  rmf:smoked_toast:
+    type: smoking
+    ingredient: minecraft:bread
+    category: misc
+    time: 100
+    result:
+      id: rmf:toast
+      count: 1
+  rmf:smoked_zombie_jerky:
+    type: smoking
+    ingredient: minecraft:rotten_flesh
+    category: misc
+    time: 100
+    result:
+      id: rmf:zombie_jerky
+      count: 1
+  rmf:cut_bacon:
+    type: stonecutting
+    ingredient: minecraft:porkchop
+    result:
+      id: rmf:bacon
+      count: 2
+  rmf:cut_bone:
+    type: stonecutting
+    ingredient: minecraft:bone_block
+    result:
+      id: minecraft:bone
+      count: 2
+  rmf:cut_cake_slice:
+    type: stonecutting
+    ingredient: minecraft:cake
+    result:
+      id: rmf:cake_slice
+      count: 7
+  rmf:cut_cheese_from_end_stone:
+    type: stonecutting
+    ingredient: minecraft:end_stone
+    result:
+      id: rmf:cheese
+      count: 3
+  rmf:cut_cheese_from_sponge:
+    type: stonecutting
+    ingredient: minecraft:sponge
+    result:
+      id: rmf:cheese
+      count: 9
+  rmf:cut_chicken_wing:
+    type: stonecutting
+    ingredient: minecraft:chicken
+    result:
+      id: rmf:chicken_wing
+      count: 2
+  rmf:cut_cooked_chicken_wing:
+    type: stonecutting
+    ingredient: minecraft:cooked_chicken
+    result:
+      id: rmf:cooked_chicken_wing
+      count: 2
+  rmf:cut_dough_baguette:
+    type: stonecutting
+    ingredient: rmf:shaped_dough
+    result:
+      id: rmf:shaped_dough
+      count: 1
+  rmf:cut_dough_croissant:
+    type: stonecutting
+    ingredient: rmf:shaped_dough
+    result:
+      id: rmf:shaped_dough
+      count: 1
+  rmf:cut_dough_muffin:
+    type: stonecutting
+    ingredient: rmf:shaped_dough
+    result:
+      id: rmf:shaped_dough
+      count: 2
+  rmf:cut_dough_nut:
+    type: stonecutting
+    ingredient: rmf:shaped_dough
+    result:
+      id: rmf:shaped_dough
+      count: 2
+  rmf:cut_dough_pretzel:
+    type: stonecutting
+    ingredient: rmf:shaped_dough
+    result:
+      id: rmf:shaped_dough
+      count: 1
+  rmf:cut_lettuce:
+    type: stonecutting
+    ingredient: '#minecraft:leaves'
+    result:
+      id: rmf:lettuce
+      count: 1
+  rmf:cut_melon_slice:
+    type: stonecutting
+    ingredient: minecraft:melon
+    result:
+      id: minecraft:melon_slice
+      count: 4
+  rmf:cut_pasta:
+    type: stonecutting
+    ingredient: rmf:shaped_dough
+    result:
+      id: rmf:pasta
+      count: 1
+  rmf:cut_pie_crust:
+    type: stonecutting
+    ingredient: rmf:shaped_dough
+    result:
+      id: rmf:pie_crust
+      count: 1
+  rmf:cut_prickly_pear:
+    type: stonecutting
+    ingredient: minecraft:cactus
+    result:
+      id: rmf:prickly_pear
+      count: 1
+  rmf:cut_pufferfish_tail:
+    type: stonecutting
+    ingredient: minecraft:pufferfish
+    result:
+      id: rmf:pufferfish_tail
+      count: 1
+  rmf:cut_pumpkin_pie_slice:
+    type: stonecutting
+    ingredient: minecraft:pumpkin_pie
+    result:
+      id: rmf:pumpkin_pie_slice
+      count: 4
+  rmf:cut_pumpkin_slice:
+    type: stonecutting
+    ingredient: minecraft:pumpkin
+    result:
+      id: rmf:pumpkin_slice
+      count: 4

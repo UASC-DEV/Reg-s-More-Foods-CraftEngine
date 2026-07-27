@@ -1,0 +1,143 @@
+# Reg's More Foods - Vanilla Recipe Overrides
+recipes:
+  minecraft:cake:
+    type: shaped
+    category: misc
+    group: cake
+    pattern:
+      - "AAA"
+      - "BEB"
+      - "CCC"
+    ingredients:
+      A:
+        - rabbit_foot
+        - milk_bucket
+      B: sugar
+      C: wheat
+      E: "#minecraft:eggs"
+    result:
+      id: minecraft:cake
+      count: 1
+  minecraft:cookie:
+    type: shapeless
+    category: misc
+    group: cookie
+    ingredients:
+      - "#minecraft:eggs"
+      - wheat
+    result:
+      id: minecraft:cookie
+      count: 4
+  minecraft:melon:
+    type: shaped
+    category: misc
+    group: melon
+    pattern:
+      - "MMM"
+      - "MMM"
+      - "MMM"
+    ingredients:
+      M: melon_slice
+    result:
+      id: minecraft:melon
+      count: 1
+  minecraft:melon_seeds:
+    type: shapeless
+    category: misc
+    group: melon_seeds
+    ingredients:
+      - melon_slice
+    result:
+      id: minecraft:melon_seeds
+      count: 1
+  minecraft:campfire:
+    type: shaped
+    category: misc
+    group: campfire
+    pattern:
+      - " S "
+      - "SIS"
+      - "LLL"
+    ingredients:
+      S: stick
+      I: "#minecraft:coals"
+      L: "#minecraft:logs"
+    result:
+      id: minecraft:campfire
+      count: 1
+  minecraft:soul_campfire:
+    type: shaped
+    category: misc
+    group: soul_campfire
+    pattern:
+      - " S "
+      - "SIS"
+      - "LLL"
+    ingredients:
+      S: stick
+      I: soul_sand
+      L: "#minecraft:logs"
+    result:
+      id: minecraft:soul_campfire
+      count: 1
+  minecraft:mushroom_stew:
+    type: shapeless
+    category: misc
+    group: mushroom_stew
+    ingredients:
+      - red_mushroom
+      - brown_mushroom
+      - bowl
+    result:
+      id: minecraft:mushroom_stew
+      count: 1
+  minecraft:fermented_spider_eye:
+    type: shapeless
+    category: misc
+    group: fermented_spider_eye
+    ingredients:
+      - spider_eye
+      - brown_mushroom
+      - sugar
+    result:
+      id: minecraft:fermented_spider_eye
+      count: 1
+  minecraft:glistering_melon_slice:
+    type: shapeless
+    category: misc
+    group: glistering_melon_slice
+    ingredients:
+      - melon_slice
+      - gold_nugget
+      - gold_nugget
+      - gold_nugget
+      - gold_nugget
+      - gold_nugget
+      - gold_nugget
+      - gold_nugget
+      - gold_nugget
+    result:
+      id: minecraft:glistering_melon_slice
+      count: 1
+  minecraft:red_dye_from_beetroot:
+    type: shapeless
+    category: misc
+    group: red_dye
+    ingredients:
+      - beetroot
+    result:
+      id: minecraft:red_dye
+      count: 1
+  minecraft:stonecutter:
+    type: shaped
+    category: misc
+    group: stonecutter
+    pattern:
+      - " I "
+      - "SSS"
+    ingredients:
+      I: iron_ingot
+      S: stone
+    result:
+      id: minecraft:stonecutter
+      count: 1

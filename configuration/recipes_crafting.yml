@@ -1,0 +1,3302 @@
+# Reg's More Foods - Crafting Recipes
+# Auto-generated from data pack
+
+recipes:
+  rmf:apple_pie:
+    type: shapeless
+    ingredients:
+      - minecraft:apple
+      - minecraft:apple
+      - minecraft:sugar
+      - '#minecraft:eggs'
+    category: misc
+    result:
+      id: rmf:apple_pie
+      count: 1
+  rmf:baguette:
+    type: shaped
+    pattern:
+      - ' WW'
+      - 'WWW'
+      - 'WW '
+    ingredients:
+      W: minecraft:wheat
+    category: misc
+    group: 'baguette'
+    result:
+      id: rmf:baguette
+      count: 1
+  rmf:baking_pan:
+    type: shaped
+    pattern:
+      - 'NCC'
+      - 'NCC'
+      - 'LNN'
+    ingredients:
+      N: minecraft:nether_brick
+      C: minecraft:copper_ingot
+      L: minecraft:leather
+    category: equipment
+    result:
+      id: rmf:baking_pan
+      count: 1
+  rmf:beef_burger:
+    type: shapeless
+    ingredients:
+      - minecraft:bread
+      - rmf:lettuce
+      - minecraft:beetroot
+      - [minecraft:beef, minecraft:porkchop]
+      - minecraft:bread
+    category: misc
+    result:
+      id: rmf:beef_burger
+      count: 1
+  rmf:berry_cookie:
+    type: shaped
+    pattern:
+      - '#X#'
+    ingredients:
+      '#': minecraft:wheat
+      X: minecraft:sweet_berries
+    category: misc
+    result:
+      id: rmf:berry_cookie
+      count: 8
+  rmf:berry_cookie_dough:
+    type: shapeless
+    ingredients:
+      - rmf:shaped_dough
+      - minecraft:sweet_berries
+    category: misc
+    result:
+      id: rmf:shaped_dough
+      count: 16
+  rmf:biomass:
+    type: shaped
+    pattern:
+      - 'AA'
+      - 'AB'
+    ingredients:
+      A: [rmf:rice, rmf:pasta, rmf:lettuce, minecraft:bone_meal]
+      B: [minecraft:leaf_litter, rmf:lettuce]
+    category: misc
+    result:
+      id: rmf:biomass
+      count: 1
+  rmf:blackberry:
+    type: shapeless
+    ingredients:
+      - minecraft:black_dye
+      - minecraft:sweet_berries
+      - minecraft:bone_meal
+    category: misc
+    result:
+      id: rmf:blackberry
+      count: 1
+  rmf:blazing_stew:
+    type: shapeless
+    ingredients:
+      - minecraft:crimson_fungus
+      - minecraft:warped_fungus
+      - minecraft:blaze_powder
+      - minecraft:bowl
+    category: misc
+    result:
+      id: rmf:blazing_stew
+      count: 1
+  rmf:blueberry:
+    type: shapeless
+    ingredients:
+      - minecraft:blue_dye
+      - minecraft:sweet_berries
+      - minecraft:bone_meal
+    category: misc
+    result:
+      id: rmf:blueberry
+      count: 1
+  rmf:brownie:
+    type: shaped
+    pattern:
+      - 'CSC'
+      - 'WWW'
+    ingredients:
+      W: minecraft:wheat
+      C: minecraft:cocoa_beans
+      S: minecraft:sugar
+    category: misc
+    group: 'brownie'
+    result:
+      id: rmf:brownie
+      count: 6
+  rmf:brownie_from_dough:
+    type: shaped
+    pattern:
+      - 'CSC'
+      - ' W '
+    ingredients:
+      W: rmf:shaped_dough
+      C: minecraft:cocoa_beans
+      S: minecraft:sugar
+    category: misc
+    group: 'brownie'
+    result:
+      id: rmf:brownie
+      count: 6
+  rmf:burrito:
+    type: shaped
+    pattern:
+      - 'WCW'
+      - 'WMW'
+      - 'WSW'
+    ingredients:
+      W: minecraft:wheat
+      C: [rmf:cheese, rmf:cottage_cheese]
+      M: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      S: minecraft:mushroom_stew
+    category: misc
+    group: 'burrito'
+    result:
+      id: rmf:burrito
+      count: 1
+  rmf:burrito_from_dough:
+    type: shaped
+    pattern:
+      - ' C '
+      - 'WMW'
+      - ' S '
+    ingredients:
+      W: rmf:shaped_dough
+      C: [rmf:cheese, rmf:cottage_cheese]
+      M: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      S: minecraft:mushroom_stew
+    category: misc
+    group: 'burrito'
+    result:
+      id: rmf:burrito
+      count: 2
+  rmf:cake_from_dough:
+    type: shaped
+    pattern:
+      - 'AAA'
+      - 'BEB'
+      - ' D '
+    ingredients:
+      A: [rmf:milk_barrel, minecraft:milk_bucket]
+      B: minecraft:sugar
+      D: rmf:shaped_dough
+      E: '#minecraft:eggs'
+    category: misc
+    group: 'cake'
+    result:
+      id: minecraft:cake
+      count: 1
+  rmf:carrot_cake:
+    type: shaped
+    pattern:
+      - 'CCC'
+      - 'ZQZ'
+      - 'YTY'
+    ingredients:
+      C: minecraft:carrot
+      Y: minecraft:wheat
+      Z: '#minecraft:eggs'
+      Q: rmf:vegetable_oil
+      T: minecraft:sugar
+    category: misc
+    group: 'carrot cake'
+    result:
+      id: rmf:carrot_cake
+      count: 1
+  rmf:carrot_cake_from_dough:
+    type: shaped
+    pattern:
+      - 'CCC'
+      - 'ZQZ'
+      - 'YTY'
+    ingredients:
+      C: minecraft:carrot
+      Y: rmf:shaped_dough
+      Z: '#minecraft:eggs'
+      Q: rmf:vegetable_oil
+      T: minecraft:sugar
+    category: misc
+    group: 'carrot cake'
+    result:
+      id: rmf:carrot_cake
+      count: 3
+  rmf:cat_food:
+    type: shapeless
+    ingredients:
+      - [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon, minecraft:beef, minecraft:chicken, minecraft:mutton, minecraft:porkchop, minecraft:rabbit, minecraft:cod, minecraft:salmon]
+      - minecraft:bone_meal
+      - minecraft:bowl
+    category: misc
+    result:
+      id: rmf:cat_food
+      count: 1
+  rmf:cereal:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - 'WMW'
+      - ' B '
+    ingredients:
+      W: minecraft:wheat
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      B: minecraft:bowl
+    category: misc
+    result:
+      id: rmf:cereal
+      count: 1
+  rmf:cheese_pizza_slice:
+    type: shaped
+    pattern:
+      - 'CCC'
+      - 'TTT'
+      - 'YQY'
+    ingredients:
+      T: minecraft:beetroot_soup
+      Y: minecraft:wheat
+      C: [rmf:cheese, rmf:cottage_cheese]
+      Q: '#minecraft:eggs'
+    category: misc
+    group: 'cheese_pizza'
+    result:
+      id: rmf:cheese_pizza_slice
+      count: 2
+  rmf:cheese_pizza_slice_from_dough:
+    type: shaped
+    pattern:
+      - 'CCC'
+      - 'TTT'
+      - 'YQY'
+    ingredients:
+      T: minecraft:beetroot_soup
+      Y: rmf:shaped_dough
+      C: [rmf:cheese, rmf:cottage_cheese]
+      Q: '#minecraft:eggs'
+    category: misc
+    group: 'cheese_pizza'
+    result:
+      id: rmf:cheese_pizza_slice
+      count: 4
+  rmf:cheese_sandwich:
+    type: shaped
+    pattern:
+      - 'BCB'
+      - ' E '
+    ingredients:
+      B: minecraft:bread
+      E: '#minecraft:eggs'
+      C: [rmf:cheese, rmf:cottage_cheese]
+    category: misc
+    result:
+      id: rmf:cheese_sandwich
+      count: 1
+  rmf:cheeseburger:
+    type: shapeless
+    ingredients:
+      - minecraft:bread
+      - rmf:lettuce
+      - [rmf:cheese, rmf:cottage_cheese]
+      - minecraft:beetroot
+      - [minecraft:beef, minecraft:porkchop]
+      - minecraft:bread
+    category: misc
+    result:
+      id: rmf:cheeseburger
+      count: 1
+  rmf:cheesecake:
+    type: shaped
+    pattern:
+      - 'CCC'
+      - 'ZQZ'
+      - 'YTY'
+    ingredients:
+      C: [rmf:cheese, rmf:cottage_cheese]
+      Y: minecraft:wheat
+      Z: '#minecraft:eggs'
+      Q: [rmf:milk_barrel, minecraft:milk_bucket]
+      T: minecraft:sugar
+    category: misc
+    group: 'cheesecake'
+    result:
+      id: rmf:cheesecake
+      count: 1
+  rmf:cheesecake_from_dough:
+    type: shaped
+    pattern:
+      - 'CCC'
+      - 'ZQZ'
+      - 'YTY'
+    ingredients:
+      C: [rmf:cheese, rmf:cottage_cheese]
+      Y: rmf:shaped_dough
+      Z: '#minecraft:eggs'
+      Q: [rmf:milk_barrel, minecraft:milk_bucket]
+      T: minecraft:sugar
+    category: misc
+    group: 'cheesecake'
+    result:
+      id: rmf:cheesecake
+      count: 3
+  rmf:chef_apron:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - 'SWS'
+      - 'W W'
+    ingredients:
+      W: '#minecraft:wool'
+      S: minecraft:string
+    category: equipment
+    result:
+      id: rmf:chef_apron
+      count: 1
+  rmf:chef_hat:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - 'WLW'
+    ingredients:
+      W: '#minecraft:wool'
+      L: minecraft:leather_helmet
+    category: equipment
+    result:
+      id: rmf:chef_hat
+      count: 1
+  rmf:chicken_burger:
+    type: shapeless
+    ingredients:
+      - minecraft:bread
+      - rmf:lettuce
+      - [rmf:cheese, rmf:cottage_cheese]
+      - minecraft:beetroot
+      - minecraft:chicken
+      - minecraft:bread
+    category: misc
+    result:
+      id: rmf:chicken_burger
+      count: 1
+  rmf:chicken_parmesan:
+    type: shaped
+    pattern:
+      - 'THT'
+      - 'CSC'
+    ingredients:
+      H: minecraft:cooked_chicken
+      C: [rmf:cheese, rmf:cottage_cheese]
+      T: minecraft:beetroot_soup
+      S: rmf:seasoning
+    category: misc
+    result:
+      id: rmf:chicken_parmesan
+      count: 2
+  rmf:chicken_soup:
+    type: shaped
+    pattern:
+      - ' B '
+      - 'RWC'
+      - ' O '
+    ingredients:
+      W: [rmf:water_barrel, minecraft:water_bucket]
+      B: rmf:pasta
+      C: [minecraft:carrot, rmf:lettuce]
+      R: minecraft:chicken
+      O: minecraft:bowl
+    category: misc
+    result:
+      id: rmf:chicken_soup
+      count: 1
+  rmf:chocolate_cake:
+    type: shaped
+    pattern:
+      - 'CCC'
+      - 'SES'
+      - 'WWW'
+    ingredients:
+      W: minecraft:wheat
+      C: minecraft:cocoa_beans
+      S: minecraft:sugar
+      E: '#minecraft:eggs'
+    category: misc
+    group: 'chocolate cake'
+    result:
+      id: rmf:chocolate_cake
+      count: 1
+  rmf:chocolate_cake_from_dough:
+    type: shaped
+    pattern:
+      - 'CCC'
+      - 'SES'
+      - ' W '
+    ingredients:
+      W: rmf:shaped_dough
+      C: minecraft:cocoa_beans
+      S: minecraft:sugar
+      E: '#minecraft:eggs'
+    category: misc
+    group: 'chocolate cake'
+    result:
+      id: rmf:chocolate_cake
+      count: 1
+  rmf:chocolate_cupcake:
+    type: shaped
+    pattern:
+      - 'CMC'
+      - 'WWW'
+      - ' W '
+    ingredients:
+      W: minecraft:wheat
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      C: minecraft:cocoa_beans
+    category: misc
+    group: 'cupcake'
+    result:
+      id: rmf:chocolate_cupcake
+      count: 3
+  rmf:chocolate_cupcake_from_dough:
+    type: shaped
+    pattern:
+      - 'CMC'
+      - ' W '
+    ingredients:
+      W: rmf:shaped_dough
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      C: minecraft:cocoa_beans
+    category: misc
+    group: 'cupcake'
+    result:
+      id: rmf:chocolate_cupcake
+      count: 2
+  rmf:chocolate_ice_cream:
+    type: shaped
+    pattern:
+      - 'S M'
+      - 'WCW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      W: minecraft:wheat
+      C: minecraft:cocoa_beans
+    category: misc
+    group: 'ice'
+    result:
+      id: rmf:chocolate_ice_cream
+      count: 3
+  rmf:chocolate_ice_cream_from_dough:
+    type: shaped
+    pattern:
+      - 'SCM'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      W: rmf:shaped_dough
+      C: minecraft:cocoa_beans
+    category: misc
+    group: 'ice'
+    result:
+      id: rmf:chocolate_ice_cream
+      count: 3
+  rmf:chocolate_milk:
+    type: shapeless
+    ingredients:
+      - minecraft:cocoa_beans
+      - minecraft:cocoa_beans
+      - minecraft:cocoa_beans
+      - [rmf:milk_barrel, minecraft:milk_bucket]
+    category: misc
+    result:
+      id: rmf:chocolate_milk
+      count: 1
+  rmf:chocolate_pretzel:
+    type: shaped
+    pattern:
+      - 'WCW'
+      - ' W '
+      - 'W W'
+    ingredients:
+      W: minecraft:wheat
+      C: minecraft:cocoa_beans
+    category: misc
+    group: 'pretzel'
+    result:
+      id: rmf:pretzel
+      count: 1
+  rmf:churro:
+    type: shaped
+    pattern:
+      - 'WSW'
+      - 'WMW'
+      - 'WSW'
+    ingredients:
+      W: minecraft:wheat
+      S: minecraft:sugar
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+    category: misc
+    group: 'churro'
+    result:
+      id: rmf:churro
+      count: 1
+  rmf:churro_from_dough:
+    type: shaped
+    pattern:
+      - ' S '
+      - 'WMW'
+      - ' S '
+    ingredients:
+      W: rmf:shaped_dough
+      S: minecraft:sugar
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+    category: misc
+    group: 'churro'
+    result:
+      id: rmf:churro
+      count: 1
+  rmf:cleaver:
+    type: shaped
+    pattern:
+      - ' II'
+      - ' II'
+      - 'S  '
+    ingredients:
+      I: minecraft:iron_ingot
+      S: minecraft:stick
+    category: equipment
+    result:
+      id: rmf:cleaver
+      count: 1
+  rmf:cocoa_cookie:
+    type: shaped
+    pattern:
+      - 'X#X'
+    ingredients:
+      '#': minecraft:wheat
+      X: minecraft:cocoa_beans
+    category: misc
+    result:
+      id: rmf:cocoa_cookie
+      count: 8
+  rmf:cocoa_cookie_dough:
+    type: shapeless
+    ingredients:
+      - rmf:shaped_dough
+      - minecraft:cocoa_beans
+      - minecraft:cocoa_beans
+    category: misc
+    result:
+      id: rmf:shaped_dough
+      count: 16
+  rmf:cookie_dough:
+    type: shapeless
+    ingredients:
+      - rmf:shaped_dough
+      - minecraft:cocoa_beans
+    category: misc
+    result:
+      id: rmf:shaped_dough
+      count: 16
+  rmf:cooking_pot:
+    type: shaped
+    pattern:
+      - 'LCL'
+      - ' S '
+    ingredients:
+      L: minecraft:leather
+      C: minecraft:cauldron
+      S: [minecraft:smooth_stone_slab, minecraft:polished_blackstone_slab]
+    category: misc
+    result:
+      id: rmf:cooking_pot
+      count: 1
+  rmf:corn_dog:
+    type: shaped
+    pattern:
+      - ' W '
+      - 'WMW'
+      - ' S '
+    ingredients:
+      W: minecraft:wheat
+      M: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      S: minecraft:stick
+    category: misc
+    group: 'corn dog'
+    result:
+      id: rmf:corn_dog
+      count: 1
+  rmf:corn_dog_from_dough:
+    type: shaped
+    pattern:
+      - 'W'
+      - 'M'
+      - 'S'
+    ingredients:
+      W: rmf:shaped_dough
+      M: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      S: minecraft:stick
+    category: misc
+    group: 'corn dog'
+    result:
+      id: rmf:corn_dog
+      count: 1
+  rmf:cottage_cheese:
+    type: shaped
+    pattern:
+      - ' Y '
+      - 'VSV'
+      - 'MMM'
+    ingredients:
+      Y: minecraft:yellow_dye
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      V: rmf:vinegar
+      S: rmf:seasoning
+    category: misc
+    result:
+      id: rmf:cottage_cheese
+      count: 1
+  rmf:cracker:
+    type: shaped
+    pattern:
+      - 'VBS'
+      - 'WWW'
+    ingredients:
+      V: rmf:vegetable_oil
+      B: [rmf:water_barrel, minecraft:water_bucket]
+      S: rmf:seasoning
+      W: minecraft:wheat
+    category: misc
+    group: 'cracker'
+    result:
+      id: rmf:cracker
+      count: 6
+  rmf:cracker_from_dough:
+    type: shaped
+    pattern:
+      - 'VBS'
+      - ' W '
+    ingredients:
+      V: rmf:vegetable_oil
+      B: [rmf:water_barrel, minecraft:water_bucket]
+      S: rmf:seasoning
+      W: rmf:shaped_dough
+    category: misc
+    group: 'cracker'
+    result:
+      id: rmf:cracker
+      count: 6
+  rmf:crimson_nylium:
+    type: shaped
+    pattern:
+      - ' C '
+      - 'CNC'
+      - ' C '
+    ingredients:
+      C: minecraft:crimson_roots
+      N: minecraft:netherrack
+    category: building
+    result:
+      id: minecraft:crimson_nylium
+      count: 1
+  rmf:croissant:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - '  W'
+      - ' WW'
+    ingredients:
+      W: minecraft:wheat
+    category: misc
+    result:
+      id: rmf:croissant
+      count: 1
+  rmf:crowbar:
+    type: shaped
+    pattern:
+      - '  I'
+      - ' L '
+      - 'I  '
+    ingredients:
+      I: minecraft:iron_ingot
+      L: minecraft:leather
+    category: equipment
+    result:
+      id: rmf:crowbar
+      count: 1
+  rmf:cupcake:
+    type: shaped
+    pattern:
+      - 'SMS'
+      - 'WWW'
+      - ' W '
+    ingredients:
+      W: minecraft:wheat
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      S: minecraft:sugar
+    category: misc
+    group: 'cupcake'
+    result:
+      id: rmf:cupcake
+      count: 3
+  rmf:cupcake_from_dough:
+    type: shaped
+    pattern:
+      - 'SMS'
+      - ' W '
+    ingredients:
+      W: rmf:shaped_dough
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      S: minecraft:sugar
+    category: misc
+    group: 'cupcake'
+    result:
+      id: rmf:cupcake
+      count: 2
+  rmf:curry:
+    type: shaped
+    pattern:
+      - 'S V'
+      - 'CRW'
+      - ' B '
+    ingredients:
+      S: rmf:seasoning
+      C: minecraft:crimson_fungus
+      R: rmf:rice
+      V: rmf:vegetable_oil
+      W: minecraft:warped_fungus
+      B: minecraft:bowl
+    category: misc
+    result:
+      id: rmf:curry
+      count: 1
+  rmf:cut_potatoes:
+    type: shapeless
+    ingredients:
+      - rmf:salt
+      - minecraft:baked_potato
+      - rmf:salt
+    category: misc
+    result:
+      id: rmf:cut_potatoes
+      count: 3
+  rmf:cutting_board:
+    type: shaped
+    pattern:
+      - ' DI'
+      - ' SI'
+      - 'W  '
+    ingredients:
+      D: minecraft:diamond
+      I: minecraft:iron_ingot
+      S: minecraft:stick
+      W: '#minecraft:wooden_slabs'
+    category: equipment
+    result:
+      id: rmf:cutting_board
+      count: 1
+  rmf:dark_chocolate:
+    type: shaped
+    pattern:
+      - 'CCC'
+      - ' S '
+    ingredients:
+      C: minecraft:cocoa_beans
+      S: minecraft:sugar
+    category: misc
+    group: 'chocolate bars'
+    result:
+      id: rmf:dark_chocolate
+      count: 3
+  rmf:diamond_apple:
+    type: shaped
+    pattern:
+      - 'DDD'
+      - 'DAD'
+      - 'DDD'
+    ingredients:
+      D: minecraft:diamond
+      A: minecraft:apple
+    category: misc
+    group: 'apples'
+    result:
+      id: rmf:diamond_apple
+      count: 1
+  rmf:diamond_shears:
+    type: shaped
+    pattern:
+      - ' D'
+      - 'D '
+    ingredients:
+      D: minecraft:diamond
+    category: equipment
+    result:
+      id: rmf:diamond_shears
+      count: 1
+  rmf:display_glass_bottle:
+    type: shapeless
+    ingredients:
+      - minecraft:item_frame
+      - minecraft:glass_bottle
+    category: misc
+    result:
+      id: rmf:display_glass_bottle
+      count: 1
+  rmf:dog_food:
+    type: shapeless
+    ingredients:
+      - [minecraft:apple, '#minecraft:wolf_food', minecraft:carrot, minecraft:egg, minecraft:brown_egg, minecraft:blue_egg, minecraft:baked_potato, minecraft:pumpkin]
+      - minecraft:bone
+      - minecraft:bowl
+    category: misc
+    result:
+      id: rmf:dog_food
+      count: 1
+  rmf:dragon_fruit:
+    type: shaped
+    pattern:
+      - 'D'
+      - 'C'
+      - 'W'
+    ingredients:
+      D: minecraft:dragon_breath
+      C: minecraft:chorus_fruit
+      W: [rmf:water_barrel, minecraft:water_bucket]
+    category: misc
+    result:
+      id: rmf:dragon_fruit
+      count: 1
+  rmf:dumpling:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - 'MXS'
+      - 'WWW'
+    ingredients:
+      X: [minecraft:arms_up_pottery_sherd, minecraft:beef, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:cod, minecraft:glow_berries, minecraft:mutton, minecraft:poisonous_potato, minecraft:porkchop, minecraft:potato, minecraft:rabbit, minecraft:salmon, minecraft:sweet_berries]
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      S: rmf:seasoning
+      W: minecraft:wheat
+    category: misc
+    group: 'dumplings'
+    result:
+      id: rmf:dumpling
+      count: 2
+  rmf:dumpling_from_dough:
+    type: shaped
+    pattern:
+      - ' W '
+      - 'MXS'
+      - ' W '
+    ingredients:
+      X: [minecraft:arms_up_pottery_sherd, minecraft:beef, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:cod, minecraft:glow_berries, minecraft:mutton, minecraft:poisonous_potato, minecraft:porkchop, minecraft:potato, minecraft:rabbit, minecraft:salmon, minecraft:sweet_berries]
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      S: rmf:seasoning
+      W: rmf:shaped_dough
+    category: misc
+    group: 'dumplings'
+    result:
+      id: rmf:dumpling
+      count: 2
+  rmf:emerald_apple:
+    type: shaped
+    pattern:
+      - 'DDD'
+      - 'DAD'
+      - 'DDD'
+    ingredients:
+      D: minecraft:emerald
+      A: minecraft:apple
+    category: misc
+    group: 'apples'
+    result:
+      id: rmf:emerald_apple
+      count: 1
+  rmf:enchanted_diamond_apple:
+    type: shaped
+    pattern:
+      - 'DDD'
+      - 'DAD'
+      - 'DDD'
+    ingredients:
+      D: minecraft:diamond_block
+      A: minecraft:enchanted_golden_apple
+    category: misc
+    group: 'apples'
+    result:
+      id: rmf:enchanted_diamond_apple
+      count: 1
+  rmf:enchanted_emerald_apple:
+    type: shaped
+    pattern:
+      - 'DDD'
+      - 'DAD'
+      - 'DDD'
+    ingredients:
+      D: minecraft:emerald_block
+      A: minecraft:enchanted_golden_apple
+    category: misc
+    group: 'apples'
+    result:
+      id: rmf:enchanted_emerald_apple
+      count: 1
+  rmf:farmer_burger:
+    type: shapeless
+    ingredients:
+      - minecraft:bread
+      - [minecraft:beef, minecraft:porkchop]
+      - rmf:lettuce
+      - [rmf:cheese, rmf:cottage_cheese]
+      - minecraft:beetroot
+      - minecraft:bread
+      - [minecraft:beef, minecraft:porkchop]
+      - minecraft:bread
+    category: misc
+    result:
+      id: rmf:farmer_burger
+      count: 1
+  rmf:filled_donut:
+    type: shaped
+    pattern:
+      - ' W '
+      - 'WBW'
+      - ' W '
+    ingredients:
+      W: minecraft:wheat
+      B: minecraft:sweet_berries
+    category: misc
+    group: 'filled donut'
+    result:
+      id: rmf:filled_donut
+      count: 2
+  rmf:filled_donut_from_dough:
+    type: shaped
+    pattern:
+      - 'WBW'
+    ingredients:
+      W: rmf:shaped_dough
+      B: minecraft:sweet_berries
+    category: misc
+    group: 'filled donut'
+    result:
+      id: rmf:filled_donut
+      count: 3
+  rmf:fillet_burger:
+    type: shapeless
+    ingredients:
+      - minecraft:bread
+      - [minecraft:cod, minecraft:salmon]
+      - [rmf:cheese, rmf:cottage_cheese]
+      - [minecraft:cod, minecraft:salmon]
+      - minecraft:bread
+    category: misc
+    result:
+      id: rmf:fillet_burger
+      count: 1
+  rmf:fire_extinguisher:
+    type: shaped
+    pattern:
+      - 'DIL'
+      - 'RBR'
+      - 'RSR'
+    ingredients:
+      D: minecraft:dispenser
+      I: minecraft:iron_ingot
+      L: minecraft:lever
+      R: minecraft:red_dye
+      B: minecraft:bucket
+      S: minecraft:smooth_stone_slab
+    category: misc
+    result:
+      id: rmf:fire_extinguisher
+      count: 1
+  rmf:fish_and_chips:
+    type: shapeless
+    ingredients:
+      - [minecraft:cooked_cod, minecraft:cooked_salmon]
+      - rmf:seasoning
+      - minecraft:baked_potato
+    category: misc
+    result:
+      id: rmf:fish_and_chips
+      count: 1
+  rmf:french_toast:
+    type: shapeless
+    ingredients:
+      - minecraft:bread
+      - '#minecraft:eggs'
+      - [rmf:milk_barrel, minecraft:milk_bucket]
+      - rmf:seasoning
+    category: misc
+    result:
+      id: rmf:french_toast
+      count: 2
+  rmf:fried_rice:
+    type: shaped
+    pattern:
+      - 'S V'
+      - 'CRE'
+      - ' B '
+    ingredients:
+      S: rmf:seasoning
+      C: minecraft:carrot
+      R: rmf:rice
+      V: rmf:vegetable_oil
+      E: '#minecraft:eggs'
+      B: minecraft:bowl
+    category: misc
+    result:
+      id: rmf:fried_rice
+      count: 1
+  rmf:frosted_pumpkin_pie:
+    type: shapeless
+    ingredients:
+      - minecraft:pumpkin
+      - minecraft:sugar
+      - '#minecraft:eggs'
+      - [rmf:milk_barrel, minecraft:milk_bucket]
+    category: misc
+    group: 'pumpkin pie'
+    result:
+      id: rmf:frosted_pumpkin_pie
+      count: 1
+  rmf:frosted_pumpkin_pie2:
+    type: shapeless
+    ingredients:
+      - minecraft:pumpkin_pie
+      - [rmf:milk_barrel, minecraft:milk_bucket]
+    category: misc
+    group: 'pumpkin pie'
+    result:
+      id: rmf:frosted_pumpkin_pie
+      count: 1
+  rmf:fruit_punch:
+    type: shaped
+    pattern:
+      - 'TST'
+      - 'BMB'
+      - ' B '
+    ingredients:
+      T: [minecraft:sweet_berries, minecraft:glow_berries, minecraft:apple, minecraft:chorus_fruit]
+      B: minecraft:glass_bottle
+      M: [rmf:water_barrel, minecraft:water_bucket]
+      S: minecraft:sugar
+    category: misc
+    result:
+      id: rmf:fruit_punch
+      count: 3
+  rmf:frying_pan:
+    type: shaped
+    pattern:
+      - ' II'
+      - ' II'
+      - 'L  '
+    ingredients:
+      I: minecraft:iron_ingot
+      L: minecraft:leather
+    category: equipment
+    group: 'frying pan'
+    result:
+      id: rmf:frying_pan
+      count: 1
+  rmf:garlic_bread:
+    type: shapeless
+    ingredients:
+      - minecraft:bread
+      - rmf:seasoning
+      - rmf:vegetable_oil
+    category: misc
+    result:
+      id: rmf:garlic_bread
+      count: 1
+  rmf:glass_item_frame:
+    type: shapeless
+    ingredients:
+      - minecraft:item_frame
+      - minecraft:glass_pane
+    category: misc
+    result:
+      id: rmf:glass_item_frame
+      count: 1
+  rmf:glazed_donut:
+    type: shaped
+    pattern:
+      - ' M '
+      - 'SWS'
+      - 'WWW'
+    ingredients:
+      W: minecraft:wheat
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      S: minecraft:sugar
+    category: misc
+    group: 'glazed donut'
+    result:
+      id: rmf:glazed_donut
+      count: 3
+  rmf:glazed_donut_from_dough:
+    type: shaped
+    pattern:
+      - ' M '
+      - 'SWS'
+    ingredients:
+      W: rmf:shaped_dough
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      S: minecraft:sugar
+    category: misc
+    group: 'glazed donut'
+    result:
+      id: rmf:glazed_donut
+      count: 2
+  rmf:glow_berry_cookie:
+    type: shaped
+    pattern:
+      - '#X#'
+    ingredients:
+      '#': minecraft:wheat
+      X: minecraft:glow_berries
+    category: misc
+    result:
+      id: rmf:glow_berry_cookie
+      count: 8
+  rmf:glow_berry_cookie_dough:
+    type: shapeless
+    ingredients:
+      - rmf:shaped_dough
+      - minecraft:glow_berries
+    category: misc
+    result:
+      id: rmf:shaped_dough
+      count: 16
+  rmf:glow_berry_muffin:
+    type: shaped
+    pattern:
+      - ' B '
+      - 'WWW'
+      - ' W '
+    ingredients:
+      W: minecraft:wheat
+      B: minecraft:glow_berries
+    category: misc
+    group: 'muffin'
+    result:
+      id: rmf:glow_berry_muffin
+      count: 2
+  rmf:glow_berry_muffin_from_dough:
+    type: shaped
+    pattern:
+      - 'WBW'
+    ingredients:
+      W: rmf:shaped_dough
+      B: minecraft:glow_berries
+    category: misc
+    group: 'muffin'
+    result:
+      id: rmf:glow_berry_muffin
+      count: 3
+  rmf:glow_berry_pie:
+    type: shaped
+    pattern:
+      - 'GGG'
+      - 'sDE'
+    ingredients:
+      G: minecraft:glow_berries
+      s: minecraft:sugar
+      D: rmf:shaped_dough
+      E: '#minecraft:eggs'
+    category: misc
+    result:
+      id: rmf:glow_berry_pie
+      count: 1
+  rmf:glow_filled_donut:
+    type: shaped
+    pattern:
+      - ' W '
+      - 'WBW'
+      - ' W '
+    ingredients:
+      W: minecraft:wheat
+      B: minecraft:glow_berries
+    category: misc
+    group: 'glow donut'
+    result:
+      id: rmf:glow_filled_donut
+      count: 2
+  rmf:glow_filled_donut_from_dough:
+    type: shaped
+    pattern:
+      - 'WBW'
+    ingredients:
+      W: rmf:shaped_dough
+      B: minecraft:glow_berries
+    category: misc
+    group: 'glow donut'
+    result:
+      id: rmf:glow_filled_donut
+      count: 3
+  rmf:glow_glass_item_frame:
+    type: shapeless
+    ingredients:
+      - minecraft:glow_item_frame
+      - minecraft:glass_pane
+    category: misc
+    result:
+      id: rmf:glow_glass_item_frame
+      count: 1
+  rmf:gold_trophy:
+    type: shaped
+    pattern:
+      - 'G G'
+      - 'GGG'
+      - ' S '
+    ingredients:
+      G: minecraft:gold_block
+      S: minecraft:smooth_stone_slab
+    category: equipment
+    result:
+      id: rmf:gold_trophy
+      count: 1
+  rmf:golden_frying_pan:
+    type: shaped
+    pattern:
+      - ' GG'
+      - ' GG'
+      - 'L  '
+    ingredients:
+      G: minecraft:gold_ingot
+      L: minecraft:leather
+    category: equipment
+    group: 'frying pan'
+    result:
+      id: rmf:golden_frying_pan
+      count: 1
+  rmf:granola:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - 'SHS'
+      - 'WWW'
+    ingredients:
+      W: minecraft:wheat
+      S: [minecraft:wheat_seeds, minecraft:pumpkin_seeds, minecraft:melon_seeds]
+      H: minecraft:honey_bottle
+    category: misc
+    result:
+      id: rmf:granola
+      count: 3
+  rmf:herbs:
+    type: shapeless
+    ingredients:
+      - [minecraft:poppy, minecraft:oxeye_daisy, minecraft:cornflower, minecraft:dandelion, minecraft:blue_orchid, minecraft:allium, minecraft:torchflower]
+      - minecraft:wheat_seeds
+      - [minecraft:poppy, minecraft:oxeye_daisy, minecraft:cornflower, minecraft:dandelion, minecraft:blue_orchid, minecraft:allium, minecraft:torchflower]
+    category: misc
+    result:
+      id: rmf:herbs
+      count: 3
+  rmf:honey_apple:
+    type: shapeless
+    ingredients:
+      - minecraft:honey_bottle
+      - minecraft:apple
+    category: misc
+    result:
+      id: rmf:honeyed_apple
+      count: 1
+  rmf:honey_ball:
+    type: shapeless
+    ingredients:
+      - minecraft:honey_block
+    category: redstone
+    result:
+      id: rmf:honey_ball
+      count: 1
+  rmf:honey_chicken:
+    type: shapeless
+    ingredients:
+      - minecraft:honey_bottle
+      - minecraft:cooked_chicken
+      - rmf:seasoning
+    category: misc
+    result:
+      id: rmf:honey_chicken
+      count: 1
+  rmf:honey_cookie:
+    type: shaped
+    pattern:
+      - '#X#'
+    ingredients:
+      '#': minecraft:wheat
+      X: minecraft:honeycomb
+    category: misc
+    result:
+      id: rmf:honey_cookie
+      count: 8
+  rmf:honey_cookie_dough:
+    type: shapeless
+    ingredients:
+      - rmf:shaped_dough
+      - minecraft:honeycomb
+    category: misc
+    result:
+      id: rmf:shaped_dough
+      count: 16
+  rmf:honeybun:
+    type: shaped
+    pattern:
+      - 'HBE'
+      - 'WWW'
+    ingredients:
+      H: rmf:herbs
+      B: minecraft:honey_bottle
+      E: '#minecraft:eggs'
+      W: minecraft:wheat
+    category: misc
+    group: 'honeybun'
+    result:
+      id: rmf:honeybun
+      count: 2
+  rmf:honeybun_from_dough:
+    type: shaped
+    pattern:
+      - 'HBE'
+      - ' D '
+    ingredients:
+      H: rmf:herbs
+      B: minecraft:honey_bottle
+      E: '#minecraft:eggs'
+      D: rmf:shaped_dough
+    category: misc
+    group: 'honeybun'
+    result:
+      id: rmf:honeybun
+      count: 2
+  rmf:honeycomb_block:
+    type: shapeless
+    ingredients:
+      - minecraft:honeycomb_block
+    category: misc
+    result:
+      id: minecraft:honeycomb
+      count: 4
+  rmf:hot_cocoa:
+    type: shapeless
+    ingredients:
+      - minecraft:cocoa_beans
+      - minecraft:cocoa_beans
+      - minecraft:sugar
+      - [minecraft:water_bucket, rmf:water_barrel]
+      - minecraft:glass_bottle
+    category: misc
+    result:
+      id: rmf:hot_cocoa
+      count: 1
+  rmf:hot_dog:
+    type: shaped
+    pattern:
+      - 'B  '
+      - ' M '
+      - '  B'
+    ingredients:
+      M: [minecraft:cooked_porkchop, minecraft:cooked_beef]
+      B: minecraft:bread
+    category: misc
+    group: 'hot dogs'
+    result:
+      id: rmf:hot_dog
+      count: 1
+  rmf:ice_cream:
+    type: shaped
+    pattern:
+      - 'S M'
+      - 'WUW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      W: minecraft:wheat
+      U: minecraft:sugar
+    category: misc
+    group: 'ice'
+    result:
+      id: rmf:ice_cream
+      count: 3
+  rmf:ice_cream_from_dough:
+    type: shaped
+    pattern:
+      - 'SUM'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      W: rmf:shaped_dough
+      U: minecraft:sugar
+    category: misc
+    group: 'ice'
+    result:
+      id: rmf:ice_cream
+      count: 3
+  rmf:iced_tea:
+    type: shaped
+    pattern:
+      - 'SIM'
+      - 'WCW'
+      - ' W '
+    ingredients:
+      S: [rmf:water_barrel, minecraft:water_bucket]
+      I: [minecraft:ice, minecraft:packed_ice]
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      W: minecraft:glass_bottle
+      C: '#minecraft:leaves'
+    category: misc
+    result:
+      id: rmf:iced_tea
+      count: 3
+  rmf:impossible_burger:
+    type: shapeless
+    ingredients:
+      - minecraft:bread
+      - rmf:lettuce
+      - minecraft:beetroot
+      - rmf:tofu
+      - rmf:tofu
+      - minecraft:bread
+    category: misc
+    result:
+      id: rmf:impossible_burger
+      count: 1
+  rmf:item_crate:
+    type: shaped
+    pattern:
+      - 'WSW'
+      - 'S S'
+      - 'WSW'
+    ingredients:
+      W: '#minecraft:planks'
+      S: minecraft:stick
+    category: misc
+    result:
+      id: rmf:item_crate
+      count: 3
+  rmf:juicer:
+    type: shaped
+    pattern:
+      - ' S '
+      - 'SPS'
+      - ' S '
+    ingredients:
+      S: [minecraft:stone, minecraft:granite, minecraft:andesite, minecraft:diorite, minecraft:blackstone]
+      P: minecraft:stone_pressure_plate
+    category: equipment
+    result:
+      id: rmf:juicer
+      count: 1
+  rmf:kabob:
+    type: shaped
+    pattern:
+      - 'X'
+      - 'Z'
+      - 'S'
+    ingredients:
+      X: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      Z: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      S: minecraft:stick
+    category: misc
+    group: 'kabob'
+    result:
+      id: rmf:kabob
+      count: 1
+  rmf:lasagna:
+    type: shaped
+    pattern:
+      - ' C '
+      - 'MPT'
+      - ' B '
+    ingredients:
+      P: rmf:pasta
+      M: [minecraft:beef, minecraft:porkchop, minecraft:mutton]
+      C: [rmf:cheese, rmf:cottage_cheese]
+      T: minecraft:beetroot
+      B: minecraft:bowl
+    category: misc
+    result:
+      id: rmf:lasagna
+      count: 1
+  rmf:lunch_box:
+    type: shaped
+    pattern:
+      - 'iii'
+      - 'I I'
+      - 'III'
+    ingredients:
+      i: minecraft:iron_nugget
+      I: minecraft:iron_ingot
+    category: misc
+    result:
+      id: rmf:lunch_box
+      count: 1
+  rmf:mac_and_cheese:
+    type: shapeless
+    ingredients:
+      - [rmf:cheese, rmf:cottage_cheese]
+      - rmf:pasta
+      - minecraft:bowl
+    category: misc
+    result:
+      id: rmf:mac_and_cheese
+      count: 1
+  rmf:marshmallow_stick:
+    type: shapeless
+    ingredients:
+      - '#minecraft:eggs'
+      - [rmf:water_barrel, minecraft:water_bucket]
+      - [minecraft:sugar, minecraft:honey_bottle]
+      - minecraft:stick
+    category: misc
+    group: 'marshmallow'
+    result:
+      id: rmf:marshmallow_stick
+      count: 1
+  rmf:marshmallows:
+    type: shapeless
+    ingredients:
+      - '#minecraft:eggs'
+      - [rmf:water_barrel, minecraft:water_bucket]
+      - [minecraft:sugar, minecraft:honey_bottle]
+    category: misc
+    group: 'marshmallow'
+    result:
+      id: rmf:marshmallows
+      count: 1
+  rmf:mashed_potatoes:
+    type: shaped
+    pattern:
+      - ' S '
+      - 'PMP'
+      - ' B '
+    ingredients:
+      S: rmf:seasoning
+      P: minecraft:potato
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      B: minecraft:bowl
+    category: misc
+    result:
+      id: rmf:mashed_potatoes
+      count: 1
+  rmf:mct_sandwich:
+    type: shaped
+    pattern:
+      - 'BBB'
+      - 'MCT'
+      - 'BBB'
+    ingredients:
+      B: minecraft:wheat
+      M: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      T: minecraft:beetroot
+      C: [rmf:cheese, rmf:cottage_cheese]
+    category: misc
+    group: 'mct sandwich'
+    result:
+      id: rmf:mct_sandwich
+      count: 1
+  rmf:mct_sandwich_from_dough:
+    type: shaped
+    pattern:
+      - ' B '
+      - 'MCT'
+      - ' B '
+    ingredients:
+      B: rmf:shaped_dough
+      M: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      T: minecraft:beetroot
+      C: [rmf:cheese, rmf:cottage_cheese]
+    category: misc
+    group: 'mct sandwich'
+    result:
+      id: rmf:mct_sandwich
+      count: 1
+  rmf:meaty_pizza_slice:
+    type: shaped
+    pattern:
+      - 'ZBZ'
+      - 'TTT'
+      - 'YQY'
+    ingredients:
+      T: minecraft:beetroot_soup
+      Y: minecraft:wheat
+      Z: [rmf:cheese, rmf:cottage_cheese]
+      Q: '#minecraft:eggs'
+      B: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+    category: misc
+    group: 'meaty_pizza'
+    result:
+      id: rmf:meaty_pizza_slice
+      count: 2
+  rmf:meaty_pizza_slice_from_dough:
+    type: shaped
+    pattern:
+      - 'ZBZ'
+      - 'TTT'
+      - 'YQY'
+    ingredients:
+      T: minecraft:beetroot_soup
+      Y: rmf:shaped_dough
+      Z: [rmf:cheese, rmf:cottage_cheese]
+      Q: '#minecraft:eggs'
+      B: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+    category: misc
+    group: 'meaty_pizza'
+    result:
+      id: rmf:meaty_pizza_slice
+      count: 4
+  rmf:melon_seeds_from_melon:
+    type: shapeless
+    ingredients:
+      - minecraft:melon
+    category: misc
+    group: 'melon seeds'
+    result:
+      id: minecraft:melon_seeds
+      count: 4
+  rmf:menu:
+    type: shaped
+    pattern:
+      - 'GD'
+      - 'LB'
+      - 'GD'
+    ingredients:
+      G: minecraft:gold_nugget
+      D: minecraft:black_dye
+      L: minecraft:leather
+      B: minecraft:book
+    category: misc
+    result:
+      id: rmf:menu
+      count: 1
+  rmf:milk_barrel:
+    type: shaped
+    pattern:
+      - 'S S'
+      - 'SMS'
+      - 'SSS'
+    ingredients:
+      S: '#minecraft:wooden_slabs'
+      M: minecraft:milk_bucket
+    category: misc
+    result:
+      id: rmf:milk_barrel
+      count: 3
+  rmf:milk_chocolate:
+    type: shaped
+    pattern:
+      - 'CSC'
+      - ' M '
+    ingredients:
+      C: minecraft:cocoa_beans
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      S: minecraft:sugar
+    category: misc
+    group: 'chocolate bars'
+    result:
+      id: rmf:milk_chocolate
+      count: 3
+  rmf:miso_soup:
+    type: shaped
+    pattern:
+      - ' W '
+      - 'KST'
+      - ' B '
+    ingredients:
+      W: [rmf:water_barrel, minecraft:water_bucket]
+      B: minecraft:bowl
+      K: [minecraft:kelp, rmf:lettuce]
+      T: rmf:tofu
+      S: rmf:seasoning
+    category: misc
+    result:
+      id: rmf:miso_soup
+      count: 1
+  rmf:mixing_bowl:
+    type: shaped
+    pattern:
+      - 'WBW'
+      - 'WWW'
+    ingredients:
+      W: '#minecraft:planks'
+      B: minecraft:bowl
+    category: equipment
+    result:
+      id: rmf:mixing_bowl
+      count: 1
+  rmf:monster_jerky:
+    type: shapeless
+    ingredients:
+      - rmf:salt
+      - minecraft:rotten_flesh
+      - rmf:salt
+    category: misc
+    result:
+      id: rmf:monster_jerky
+      count: 1
+  rmf:monster_mash:
+    type: shaped
+    pattern:
+      - '  R'
+      - ' B '
+      - 'S  '
+    ingredients:
+      R: minecraft:rotten_flesh
+      B: minecraft:bone
+      S: minecraft:fermented_spider_eye
+    category: misc
+    result:
+      id: rmf:monster_mash
+      count: 1
+  rmf:mortar_and_pestle_acacia:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:acacia_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_bamboo:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:bamboo_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_birch:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:birch_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_brick:
+    type: shaped
+    pattern:
+      - 'BSB'
+      - ' B '
+    ingredients:
+      S: minecraft:stick
+      B: minecraft:brick
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_cherry:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:cherry_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_crimson:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:crimson_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_dark_oak:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:dark_oak_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_jungle:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:jungle_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_mangrove:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:mangrove_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_oak:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:oak_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_pale_oak:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:pale_oak_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_spruce:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:spruce_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_stone:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - ' S '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mortar_and_pestle_warped:
+    type: shaped
+    pattern:
+      - 'SsS'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: minecraft:stone
+      s: minecraft:stick
+      W: minecraft:warped_planks
+    category: equipment
+    group: 'mortar_and_pestle'
+    result:
+      id: rmf:mortar_and_pestle
+      count: 1
+  rmf:mutton_burger:
+    type: shaped
+    pattern:
+      - 'BML'
+    ingredients:
+      B: minecraft:bread
+      M: minecraft:mutton
+      L: rmf:lettuce
+    category: misc
+    result:
+      id: rmf:mutton_burger
+      count: 1
+  rmf:mycelium:
+    type: shapeless
+    ingredients:
+      - minecraft:grass_block
+      - minecraft:brown_mushroom
+      - minecraft:red_mushroom
+      - minecraft:bone_meal
+    category: building
+    result:
+      id: minecraft:mycelium
+      count: 1
+  rmf:nacho:
+    type: shapeless
+    ingredients:
+      - minecraft:wheat
+      - minecraft:wheat
+      - minecraft:wheat
+      - minecraft:wheat
+      - rmf:seasoning
+      - rmf:vegetable_oil
+    category: misc
+    group: 'nacho'
+    result:
+      id: rmf:nacho
+      count: 2
+  rmf:nacho_from_dough:
+    type: shaped
+    pattern:
+      - 'DSV'
+    ingredients:
+      D: rmf:shaped_dough
+      S: rmf:seasoning
+      V: rmf:vegetable_oil
+    category: misc
+    group: 'nacho'
+    result:
+      id: rmf:nacho
+      count: 2
+  rmf:nether_wart_soup:
+    type: shapeless
+    ingredients:
+      - minecraft:nether_wart
+      - minecraft:nether_wart
+      - [minecraft:brown_mushroom, minecraft:red_mushroom]
+      - minecraft:bowl
+    category: misc
+    result:
+      id: rmf:nether_wart_soup
+      count: 1
+  rmf:oat_milk:
+    type: shaped
+    pattern:
+      - 'HHH'
+      - 'WPV'
+      - 'SBS'
+    ingredients:
+      H: minecraft:wheat
+      W: [rmf:water_barrel, minecraft:water_bucket]
+      P: minecraft:paper
+      V: rmf:vegetable_oil
+      B: minecraft:bucket
+      S: rmf:seasoning
+    category: misc
+    result:
+      id: rmf:oat_milk
+      count: 1
+  rmf:oatmeal:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - 'WwW'
+      - ' B '
+    ingredients:
+      W: minecraft:wheat
+      w: [rmf:water_barrel, minecraft:water_bucket]
+      B: minecraft:bowl
+    category: misc
+    result:
+      id: rmf:oatmeal
+      count: 1
+  rmf:ominous_cookie:
+    type: shaped
+    pattern:
+      - ' O '
+      - 'WCW'
+      - 'SSS'
+    ingredients:
+      O: minecraft:ominous_bottle
+      W: minecraft:wheat
+      C: minecraft:cocoa_beans
+      S: rmf:seasoning
+    category: misc
+    result:
+      id: rmf:ominous_cookie
+      count: 1
+  rmf:pale_berries:
+    type: shapeless
+    ingredients:
+      - minecraft:gray_dye
+      - minecraft:sweet_berries
+      - minecraft:bone_meal
+    category: misc
+    result:
+      id: rmf:pale_berries
+      count: 1
+  rmf:pasta:
+    type: shaped
+    pattern:
+      - 'EBE'
+      - 'WWW'
+    ingredients:
+      B: [rmf:water_barrel, minecraft:water_bucket]
+      E: '#minecraft:eggs'
+      W: minecraft:wheat
+    category: misc
+    result:
+      id: rmf:pasta
+      count: 1
+  rmf:peanut:
+    type: shapeless
+    ingredients:
+      - minecraft:brown_dye
+      - minecraft:wheat_seeds
+      - minecraft:bone_meal
+    category: misc
+    result:
+      id: rmf:peanut
+      count: 1
+  rmf:pierogi:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - 'PFP'
+      - 'WWW'
+    ingredients:
+      W: minecraft:wheat
+      F: [minecraft:potato, rmf:cheese, rmf:cottage_cheese, minecraft:beef, minecraft:brown_mushroom, minecraft:red_mushroom, minecraft:sweet_berries]
+      P: minecraft:potato
+    category: misc
+    group: 'pierogi'
+    result:
+      id: rmf:pierogi
+      count: 1
+  rmf:pierogi_from_dough:
+    type: shaped
+    pattern:
+      - ' W '
+      - 'PFP'
+      - ' W '
+    ingredients:
+      W: rmf:shaped_dough
+      F: [minecraft:potato, rmf:cheese, rmf:cottage_cheese, minecraft:beef, minecraft:brown_mushroom, minecraft:red_mushroom, minecraft:sweet_berries]
+      P: minecraft:potato
+    category: misc
+    group: 'pierogi'
+    result:
+      id: rmf:pierogi
+      count: 1
+  rmf:pizza_box:
+    type: shaped
+    pattern:
+      - 'PPP'
+      - 'PPP'
+    ingredients:
+      P: minecraft:paper
+    category: misc
+    result:
+      id: rmf:pizza_box
+      count: 1
+  rmf:pizza_pouch:
+    type: shaped
+    pattern:
+      - 'WCW'
+      - 'WMW'
+      - 'WTW'
+    ingredients:
+      W: minecraft:wheat
+      C: [rmf:cheese, rmf:cottage_cheese]
+      M: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      T: minecraft:beetroot
+    category: misc
+    group: 'pizza pouch'
+    result:
+      id: rmf:pizza_pouch
+      count: 2
+  rmf:pizza_pouch_from_dough:
+    type: shaped
+    pattern:
+      - ' C '
+      - 'WMW'
+      - ' T '
+    ingredients:
+      W: rmf:shaped_dough
+      C: [rmf:cheese, rmf:cottage_cheese]
+      M: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      T: minecraft:beetroot
+    category: misc
+    group: 'pizza pouch'
+    result:
+      id: rmf:pizza_pouch
+      count: 2
+  rmf:plain_donut:
+    type: shaped
+    pattern:
+      - ' W '
+      - 'W W'
+      - ' W '
+    ingredients:
+      W: minecraft:wheat
+    category: misc
+    result:
+      id: rmf:plain_donut
+      count: 2
+  rmf:plain_muffin:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - ' W '
+    ingredients:
+      W: minecraft:wheat
+    category: misc
+    group: 'muffin'
+    result:
+      id: rmf:plain_muffin
+      count: 2
+  rmf:plate:
+    type: shaped
+    pattern:
+      - 'QQQ'
+    ingredients:
+      Q: minecraft:quartz
+    category: misc
+    result:
+      id: rmf:plate
+      count: 3
+  rmf:popcorn_bag:
+    type: shaped
+    pattern:
+      - 'P P'
+      - 'P P'
+      - ' P '
+    ingredients:
+      P: minecraft:paper
+    category: misc
+    result:
+      id: rmf:popcorn_bag
+      count: 3
+  rmf:popcorn_bucket:
+    type: shaped
+    pattern:
+      - 'WMW'
+      - 'WWW'
+      - ' B '
+    ingredients:
+      W: minecraft:wheat
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      B: minecraft:bucket
+    category: misc
+    result:
+      id: rmf:popcorn_bucket
+      count: 1
+  rmf:poutine:
+    type: shapeless
+    ingredients:
+      - minecraft:potato
+      - [rmf:cheese, rmf:cottage_cheese]
+      - minecraft:mushroom_stew
+    category: misc
+    result:
+      id: rmf:poutine
+      count: 1
+  rmf:powder_snow_bucket:
+    type: shaped
+    pattern:
+      - 'S'
+      - 'S'
+      - 'B'
+    ingredients:
+      S: minecraft:snow_block
+      B: minecraft:bucket
+    category: misc
+    result:
+      id: minecraft:powder_snow_bucket
+      count: 1
+  rmf:powder_snow_slab:
+    type: shapeless
+    ingredients:
+      - minecraft:powder_snow_bucket
+    category: misc
+    result:
+      id: rmf:powder_snow_slab
+      count: 2
+  rmf:pretzel:
+    type: shaped
+    pattern:
+      - 'W W'
+      - ' W '
+      - 'W W'
+    ingredients:
+      W: minecraft:wheat
+    category: misc
+    group: 'pretzel'
+    result:
+      id: rmf:pretzel
+      count: 1
+  rmf:pudding:
+    type: shaped
+    pattern:
+      - ' M '
+      - 'SWU'
+      - ' B '
+    ingredients:
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      S: rmf:salt
+      W: minecraft:wheat
+      U: minecraft:sugar
+      B: minecraft:bowl
+    category: misc
+    result:
+      id: rmf:pudding
+      count: 1
+  rmf:pumpkin_soup:
+    type: shapeless
+    ingredients:
+      - minecraft:bowl
+      - minecraft:pumpkin
+      - rmf:seasoning
+      - [minecraft:water_bucket, rmf:water_barrel]
+    category: misc
+    result:
+      id: rmf:pumpkin_soup
+      count: 1
+  rmf:punnet:
+    type: shaped
+    pattern:
+      - 'S S'
+      - 'S S'
+      - 'SSS'
+    ingredients:
+      S: minecraft:stick
+    category: equipment
+    result:
+      id: rmf:punnet
+      count: 1
+  rmf:quesadilla:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - 'WCW'
+      - 'MVM'
+    ingredients:
+      W: minecraft:wheat
+      C: [rmf:cheese, rmf:cottage_cheese]
+      M: [minecraft:beef, minecraft:chicken, minecraft:mutton, minecraft:porkchop, minecraft:rabbit, minecraft:cod, minecraft:salmon]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+    category: misc
+    group: 'quesadilla'
+    result:
+      id: rmf:quesadilla
+      count: 3
+  rmf:quesadilla_from_dough:
+    type: shaped
+    pattern:
+      - 'WCW'
+      - 'MVM'
+    ingredients:
+      W: rmf:shaped_dough
+      C: [rmf:cheese, rmf:cottage_cheese]
+      M: [minecraft:beef, minecraft:chicken, minecraft:mutton, minecraft:porkchop, minecraft:rabbit, minecraft:cod, minecraft:salmon]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+    category: misc
+    group: 'quesadilla'
+    result:
+      id: rmf:quesadilla
+      count: 3
+  rmf:rabbit_stew:
+    type: shapeless
+    ingredients:
+      - minecraft:baked_potato
+      - [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      - minecraft:bowl
+      - minecraft:carrot
+      - [minecraft:red_mushroom, minecraft:brown_mushroom]
+    category: misc
+    result:
+      id: minecraft:rabbit_stew
+      count: 1
+  rmf:ramen:
+    type: shaped
+    pattern:
+      - 'NIN'
+      - 'PWE'
+      - 'BBB'
+    ingredients:
+      W: [rmf:water_barrel, minecraft:water_bucket]
+      B: minecraft:bowl
+      P: [minecraft:porkchop, minecraft:beef, minecraft:cooked_porkchop, minecraft:cooked_beef]
+      N: rmf:pasta
+      I: [rmf:lettuce, minecraft:carrot, minecraft:dried_kelp]
+      E: '#minecraft:eggs'
+    category: misc
+    result:
+      id: rmf:ramen
+      count: 3
+  rmf:raspberry:
+    type: shapeless
+    ingredients:
+      - minecraft:pink_dye
+      - minecraft:sweet_berries
+      - minecraft:bone_meal
+    category: misc
+    result:
+      id: rmf:raspberry
+      count: 1
+  rmf:raw_eggs:
+    type: shapeless
+    ingredients:
+      - '#minecraft:eggs'
+      - '#minecraft:eggs'
+      - rmf:salt
+      - minecraft:bowl
+    category: misc
+    result:
+      id: rmf:raw_eggs
+      count: 1
+  rmf:raw_omelette:
+    type: shaped
+    pattern:
+      - ' S '
+      - 'EFE'
+      - ' B '
+    ingredients:
+      S: rmf:seasoning
+      E: '#minecraft:eggs'
+      F: [minecraft:beef, minecraft:chicken, minecraft:mutton, minecraft:porkchop, minecraft:rabbit, minecraft:cod, minecraft:salmon, minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:potato, minecraft:poisonous_potato, minecraft:glow_berries, minecraft:brewer_pottery_sherd, minecraft:angler_pottery_sherd, minecraft:brown_mushroom, minecraft:red_mushroom]
+      B: minecraft:bowl
+    category: misc
+    result:
+      id: rmf:raw_omelette
+      count: 1
+  rmf:ribs:
+    type: shaped
+    pattern:
+      - ' V '
+      - 'SMH'
+      - ' U '
+    ingredients:
+      V: rmf:vinegar
+      M: [minecraft:porkchop, minecraft:beef]
+      S: rmf:salt
+      H: rmf:herbs
+      U: minecraft:mushroom_stew
+    category: misc
+    result:
+      id: rmf:ribs
+      count: 2
+  rmf:rice:
+    type: shaped
+    pattern:
+      - 'SSS'
+      - 'SSS'
+      - 'WWW'
+    ingredients:
+      S: minecraft:wheat_seeds
+      W: [minecraft:water_bucket, rmf:water_barrel]
+    category: misc
+    result:
+      id: rmf:rice
+      count: 6
+  rmf:rice_bowl:
+    type: shapeless
+    ingredients:
+      - rmf:rice
+      - minecraft:bowl
+    category: misc
+    result:
+      id: rmf:rice_bowl
+      count: 1
+  rmf:rice_cake:
+    type: shaped
+    pattern:
+      - 'ESE'
+      - 'WwW'
+      - 'RRR'
+    ingredients:
+      E: '#minecraft:eggs'
+      S: rmf:seasoning
+      W: minecraft:wheat
+      w: [rmf:water_barrel, minecraft:water_bucket]
+      R: rmf:rice
+    category: misc
+    result:
+      id: rmf:rice_cake
+      count: 3
+  rmf:rotten_tomato:
+    type: shaped
+    pattern:
+      - 'TR'
+      - 'RV'
+    ingredients:
+      T: minecraft:beetroot
+      R: [minecraft:rotten_flesh, minecraft:spider_eye]
+      V: rmf:vinegar
+    category: misc
+    result:
+      id: rmf:rotten_tomato
+      count: 1
+  rmf:salad:
+    type: shapeless
+    ingredients:
+      - minecraft:bowl
+      - [rmf:lettuce, minecraft:carrot, minecraft:dried_kelp]
+      - [rmf:lettuce, minecraft:carrot, minecraft:dried_kelp]
+      - minecraft:beetroot
+    category: misc
+    result:
+      id: rmf:salad
+      count: 1
+  rmf:salt_and_seasoning:
+    type: shaped
+    pattern:
+      - 'SIs'
+    ingredients:
+      S: rmf:salt
+      I: minecraft:item_frame
+      s: rmf:seasoning
+    category: misc
+    result:
+      id: rmf:salt_and_seasoning
+      count: 1
+  rmf:scythe:
+    type: shaped
+    pattern:
+      - 'III'
+      - 'IS '
+      - 'S  '
+    ingredients:
+      I: minecraft:iron_ingot
+      S: minecraft:stick
+    category: equipment
+    result:
+      id: rmf:scythe
+      count: 1
+  rmf:seasoning:
+    type: shaped
+    pattern:
+      - ' H '
+      - 'SMs'
+      - ' H '
+    ingredients:
+      H: rmf:herbs
+      S: minecraft:sugar
+      M: [minecraft:red_mushroom, minecraft:brown_mushroom]
+      s: rmf:salt
+    category: misc
+    result:
+      id: rmf:seasoning
+      count: 1
+  rmf:shaker_cup:
+    type: shaped
+    pattern:
+      - 'I I'
+      - 'IGI'
+      - ' I '
+    ingredients:
+      I: minecraft:iron_ingot
+      G: minecraft:glass_bottle
+    category: equipment
+    result:
+      id: rmf:shaker_cup
+      count: 1
+  rmf:shepard_pie:
+    type: shaped
+    pattern:
+      - ' A '
+      - 'CMP'
+      - 'BSB'
+    ingredients:
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      S: minecraft:mushroom_stew
+      C: minecraft:carrot
+      A: [rmf:cheese, rmf:cottage_cheese]
+      P: minecraft:potato
+      B: [minecraft:beef, minecraft:porkchop, minecraft:mutton, minecraft:cooked_beef, minecraft:cooked_porkchop, minecraft:cooked_mutton]
+    category: misc
+    result:
+      id: rmf:shepard_pie
+      count: 3
+  rmf:snow_cone_black:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:black_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:black_snow_cone
+      count: 3
+  rmf:snow_cone_blue:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:blue_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:blue_snow_cone
+      count: 3
+  rmf:snow_cone_green:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:green_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:green_snow_cone
+      count: 3
+  rmf:snow_cone_light_blue:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:light_blue_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:light_blue_snow_cone
+      count: 3
+  rmf:snow_cone_lime:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:lime_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:lime_snow_cone
+      count: 3
+  rmf:snow_cone_orange:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:orange_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:orange_snow_cone
+      count: 3
+  rmf:snow_cone_pink:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:pink_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:pink_snow_cone
+      count: 3
+  rmf:snow_cone_purple:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:purple_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:purple_snow_cone
+      count: 3
+  rmf:snow_cone_red:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:red_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:red_snow_cone
+      count: 3
+  rmf:snow_cone_white:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:white_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:white_snow_cone
+      count: 3
+  rmf:snow_cone_yellow:
+    type: shaped
+    pattern:
+      - 'UDU'
+      - 'WSW'
+      - ' W '
+    ingredients:
+      S: [minecraft:powder_snow_bucket, minecraft:snow]
+      W: minecraft:paper
+      U: minecraft:sugar
+      D: minecraft:yellow_dye
+    category: misc
+    group: 'snow cone'
+    result:
+      id: rmf:yellow_snow_cone
+      count: 3
+  rmf:soy_milk:
+    type: shaped
+    pattern:
+      - 'SSS'
+      - 'WPV'
+      - ' B '
+    ingredients:
+      S: minecraft:wheat_seeds
+      W: [rmf:water_barrel, minecraft:water_bucket]
+      P: minecraft:paper
+      V: rmf:vegetable_oil
+      B: minecraft:bucket
+    category: misc
+    result:
+      id: rmf:soy_milk
+      count: 1
+  rmf:spaghetti:
+    type: shaped
+    pattern:
+      - ' S '
+      - 'TPM'
+      - ' B '
+    ingredients:
+      S: rmf:seasoning
+      T: minecraft:beetroot_soup
+      P: rmf:pasta
+      M: [minecraft:beef, minecraft:chicken, minecraft:mutton, minecraft:porkchop, minecraft:rabbit, minecraft:cod, minecraft:salmon]
+      B: minecraft:bowl
+    category: misc
+    result:
+      id: rmf:spaghetti
+      count: 1
+  rmf:spicy_mushroom_stew:
+    type: shapeless
+    ingredients:
+      - minecraft:crimson_fungus
+      - minecraft:warped_fungus
+      - minecraft:bowl
+    category: misc
+    result:
+      id: rmf:spicy_mushroom_stew
+      count: 1
+  rmf:sponge:
+    type: shaped
+    pattern:
+      - 'CCC'
+      - 'CCC'
+      - 'CCC'
+    ingredients:
+      C: rmf:cheese
+    category: building
+    result:
+      id: minecraft:sponge
+      count: 1
+  rmf:stock:
+    type: shapeless
+    ingredients:
+      - minecraft:bone
+      - [minecraft:beef, minecraft:cod, minecraft:glow_berries, minecraft:poisonous_potato, minecraft:potato, minecraft:salmon, minecraft:sweet_berries, minecraft:arms_up_pottery_sherd, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:mutton, minecraft:porkchop, minecraft:rabbit]
+      - [minecraft:beef, minecraft:cod, minecraft:glow_berries, minecraft:poisonous_potato, minecraft:potato, minecraft:salmon, minecraft:sweet_berries, minecraft:arms_up_pottery_sherd, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:mutton, minecraft:porkchop, minecraft:rabbit]
+      - minecraft:bowl
+    category: misc
+    result:
+      id: rmf:stock
+      count: 1
+  rmf:straw_hat:
+    type: shaped
+    pattern:
+      - 'WHW'
+      - 'W W'
+    ingredients:
+      W: minecraft:wheat
+      H: minecraft:hay_block
+    category: equipment
+    result:
+      id: rmf:straw_hat
+      count: 1
+  rmf:strawberry:
+    type: shapeless
+    ingredients:
+      - minecraft:red_dye
+      - minecraft:sweet_berries
+      - minecraft:bone_meal
+    category: misc
+    result:
+      id: rmf:strawberry
+      count: 1
+  rmf:stuffed_potato:
+    type: shapeless
+    ingredients:
+      - minecraft:baked_potato
+      - [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+      - [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      - [minecraft:milk_bucket, rmf:milk_barrel]
+    category: misc
+    result:
+      id: rmf:stuffed_potato
+      count: 1
+  rmf:stuffed_pumpkin:
+    type: shapeless
+    ingredients:
+      - minecraft:pumpkin
+      - [minecraft:red_mushroom, minecraft:brown_mushroom]
+      - [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:potato, minecraft:poisonous_potato, minecraft:glow_berries]
+      - [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:potato, minecraft:poisonous_potato, minecraft:glow_berries]
+      - [rmf:rice]
+    category: misc
+    result:
+      id: rmf:stuffed_pumpkin
+      count: 1
+  rmf:sushi:
+    type: shaped
+    pattern:
+      - 'VRF'
+      - 'DDD'
+    ingredients:
+      V: [minecraft:carrot, minecraft:red_mushroom, minecraft:brown_mushroom, rmf:lettuce]
+      R: rmf:rice
+      F: [minecraft:cod, minecraft:cooked_cod, minecraft:salmon, minecraft:cooked_salmon]
+      D: minecraft:dried_kelp
+    category: misc
+    result:
+      id: rmf:sushi
+      count: 2
+  rmf:sushi_log:
+    type: shaped
+    pattern:
+      - 'DDD'
+      - 'VRF'
+      - 'DDD'
+    ingredients:
+      V: [minecraft:carrot, minecraft:red_mushroom, minecraft:brown_mushroom, rmf:lettuce]
+      R: rmf:rice
+      F: [minecraft:cod, minecraft:cooked_cod, minecraft:salmon, minecraft:cooked_salmon]
+      D: minecraft:dried_kelp
+    category: misc
+    result:
+      id: rmf:sushi_log
+      count: 2
+  rmf:sweet_berry_muffin:
+    type: shaped
+    pattern:
+      - ' B '
+      - 'WWW'
+      - ' W '
+    ingredients:
+      W: minecraft:wheat
+      B: minecraft:sweet_berries
+    category: misc
+    group: 'muffin'
+    result:
+      id: rmf:sweet_berry_muffin
+      count: 2
+  rmf:sweet_berry_muffin_from_dough:
+    type: shaped
+    pattern:
+      - 'WBW'
+    ingredients:
+      W: rmf:shaped_dough
+      B: minecraft:sweet_berries
+    category: misc
+    group: 'muffin'
+    result:
+      id: rmf:sweet_berry_muffin
+      count: 3
+  rmf:sweet_berry_pie:
+    type: shaped
+    pattern:
+      - 'SSS'
+      - 'sDE'
+    ingredients:
+      S: minecraft:sweet_berries
+      s: minecraft:sugar
+      D: rmf:shaped_dough
+      E: '#minecraft:eggs'
+    category: misc
+    result:
+      id: rmf:sweet_berry_pie
+      count: 1
+  rmf:taco:
+    type: shaped
+    pattern:
+      - ' C '
+      - 'WMW'
+      - ' W '
+    ingredients:
+      C: [rmf:cheese, rmf:cottage_cheese]
+      W: minecraft:wheat
+      M: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+    category: misc
+    group: 'taco'
+    result:
+      id: rmf:taco
+      count: 3
+  rmf:taco_from_dough:
+    type: shaped
+    pattern:
+      - ' C '
+      - 'WMW'
+      - ' W '
+    ingredients:
+      C: [rmf:cheese, rmf:cottage_cheese]
+      W: rmf:shaped_dough
+      M: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
+    category: misc
+    group: 'taco'
+    result:
+      id: rmf:taco
+      count: 9
+  rmf:taiga_beans:
+    type: shapeless
+    ingredients:
+      - minecraft:white_dye
+      - minecraft:cocoa_beans
+      - minecraft:bone_meal
+    category: misc
+    result:
+      id: rmf:taiga_beans
+      count: 1
+  rmf:tea:
+    type: shaped
+    pattern:
+      - 'S M'
+      - 'WCW'
+      - ' W '
+    ingredients:
+      S: [rmf:water_barrel, minecraft:water_bucket]
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+      W: minecraft:glass_bottle
+      C: '#minecraft:leaves'
+    category: misc
+    result:
+      id: rmf:tea
+      count: 3
+  rmf:tofu:
+    type: shaped
+    pattern:
+      - ' S '
+      - 'SBS'
+      - ' W '
+    ingredients:
+      B: [minecraft:apple, '#minecraft:eggs', minecraft:kelp, minecraft:seagrass]
+      W: [rmf:water_barrel, minecraft:water_bucket]
+      S: minecraft:wheat_seeds
+    category: misc
+    result:
+      id: rmf:tofu
+      count: 3
+  rmf:tomato_sauce:
+    type: shapeless
+    ingredients:
+      - minecraft:bowl
+      - minecraft:beetroot
+      - minecraft:beetroot
+      - minecraft:beetroot
+    category: misc
+    result:
+      id: rmf:tomato_sauce
+      count: 1
+  rmf:tomato_seeds:
+    type: shapeless
+    ingredients:
+      - minecraft:beetroot
+    category: misc
+    result:
+      id: minecraft:beetroot_seeds
+      count: 1
+  rmf:tomato_soup:
+    type: shapeless
+    ingredients:
+      - minecraft:bowl
+      - minecraft:beetroot
+      - minecraft:beetroot
+      - rmf:seasoning
+      - [minecraft:water_bucket, rmf:water_barrel]
+    category: misc
+    result:
+      id: rmf:tomato_soup
+      count: 1
+  rmf:triple_display_glass_bottle:
+    type: shapeless
+    ingredients:
+      - minecraft:item_frame
+      - minecraft:glass_bottle
+      - minecraft:glass_bottle
+      - minecraft:glass_bottle
+    category: misc
+    result:
+      id: rmf:triple_display_glass_bottle
+      count: 1
+  rmf:uncooked_egg_roll:
+    type: shaped
+    pattern:
+      - ' S '
+      - 'PDE'
+      - ' C '
+    ingredients:
+      S: rmf:seasoning
+      P: [minecraft:porkchop, minecraft:chicken]
+      D: rmf:shaped_dough
+      E: '#minecraft:eggs'
+      C: minecraft:carrot
+    category: misc
+    result:
+      id: rmf:uncooked_egg_roll
+      count: 3
+  rmf:veg_burrito:
+    type: shaped
+    pattern:
+      - 'WCW'
+      - 'WVW'
+      - 'WSW'
+    ingredients:
+      W: minecraft:wheat
+      C: [rmf:cheese, rmf:cottage_cheese]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      S: minecraft:mushroom_stew
+    category: misc
+    group: 'veg_burrito'
+    result:
+      id: rmf:veg_burrito
+      count: 1
+  rmf:veg_burrito_from_dough:
+    type: shaped
+    pattern:
+      - ' C '
+      - 'WVW'
+      - ' S '
+    ingredients:
+      W: rmf:shaped_dough
+      C: [rmf:cheese, rmf:cottage_cheese]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      S: minecraft:mushroom_stew
+    category: misc
+    group: 'veg_burrito'
+    result:
+      id: rmf:veg_burrito
+      count: 2
+  rmf:veg_kabob:
+    type: shaped
+    pattern:
+      - 'Z'
+      - 'Z'
+      - 'S'
+    ingredients:
+      Z: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      S: minecraft:stick
+    category: misc
+    group: 'kabob'
+    result:
+      id: rmf:veg_kabob
+      count: 1
+  rmf:veg_pizza_slice:
+    type: shaped
+    pattern:
+      - 'ZBZ'
+      - 'TTT'
+      - 'YQY'
+    ingredients:
+      T: minecraft:beetroot_soup
+      Y: minecraft:wheat
+      Z: [rmf:cheese, rmf:cottage_cheese]
+      Q: '#minecraft:eggs'
+      B: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+    category: misc
+    group: 'veg_pizza'
+    result:
+      id: rmf:veg_pizza_slice
+      count: 2
+  rmf:veg_pizza_slice_from_dough:
+    type: shaped
+    pattern:
+      - 'ZBZ'
+      - 'TTT'
+      - 'YQY'
+    ingredients:
+      T: minecraft:beetroot_soup
+      Y: rmf:shaped_dough
+      Z: [rmf:cheese, rmf:cottage_cheese]
+      Q: '#minecraft:eggs'
+      B: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+    category: misc
+    group: 'veg_pizza'
+    result:
+      id: rmf:veg_pizza_slice
+      count: 4
+  rmf:veg_taco:
+    type: shaped
+    pattern:
+      - ' C '
+      - 'WTW'
+      - ' W '
+    ingredients:
+      C: [rmf:cheese, rmf:cottage_cheese]
+      W: minecraft:wheat
+      T: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+    category: misc
+    group: 'taco'
+    result:
+      id: rmf:veg_taco
+      count: 3
+  rmf:veg_taco_from_dough:
+    type: shaped
+    pattern:
+      - ' C '
+      - 'WTW'
+      - ' W '
+    ingredients:
+      C: [rmf:cheese, rmf:cottage_cheese]
+      W: rmf:shaped_dough
+      T: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+    category: misc
+    group: 'taco'
+    result:
+      id: rmf:veg_taco
+      count: 9
+  rmf:vegetable_oil:
+    type: shaped
+    pattern:
+      - ' S '
+      - 'SBS'
+      - ' S '
+    ingredients:
+      S: [minecraft:carrot, minecraft:beetroot_seeds, minecraft:potato, minecraft:wheat_seeds, minecraft:melon_seeds, minecraft:pumpkin_seeds, minecraft:torchflower_seeds, minecraft:pitcher_pod]
+      B: minecraft:glass_bottle
+    category: misc
+    result:
+      id: rmf:vegetable_oil
+      count: 1
+  rmf:veggie_corn_dog:
+    type: shaped
+    pattern:
+      - ' W '
+      - 'WTW'
+      - ' S '
+    ingredients:
+      W: minecraft:wheat
+      T: rmf:tofu
+      S: minecraft:stick
+    category: misc
+    group: 'corn dog'
+    result:
+      id: rmf:veg_corn_dog
+      count: 1
+  rmf:veggie_corn_dog_from_dough:
+    type: shaped
+    pattern:
+      - 'W'
+      - 'T'
+      - 'S'
+    ingredients:
+      W: rmf:shaped_dough
+      T: rmf:tofu
+      S: minecraft:stick
+    category: misc
+    group: 'corn dog'
+    result:
+      id: rmf:veg_corn_dog
+      count: 1
+  rmf:veggie_dog:
+    type: shaped
+    pattern:
+      - 'B T'
+      - ' T '
+      - 'T B'
+    ingredients:
+      T: rmf:tofu
+      B: minecraft:bread
+    category: misc
+    group: 'hot dogs'
+    result:
+      id: rmf:veggie_dog
+      count: 1
+  rmf:veggie_quesadilla:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - 'WCW'
+      - 'VVV'
+    ingredients:
+      W: minecraft:wheat
+      C: [rmf:cheese, rmf:cottage_cheese]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+    category: misc
+    group: 'quesadilla'
+    result:
+      id: rmf:veg_quesadilla
+      count: 3
+  rmf:veggie_quesadilla_from_dough:
+    type: shaped
+    pattern:
+      - 'WCW'
+      - 'VVV'
+    ingredients:
+      W: rmf:shaped_dough
+      C: [rmf:cheese, rmf:cottage_cheese]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+    category: misc
+    group: 'quesadilla'
+    result:
+      id: rmf:veg_quesadilla
+      count: 3
+  rmf:warped_nylium:
+    type: shaped
+    pattern:
+      - ' W '
+      - 'WNW'
+      - ' W '
+    ingredients:
+      W: minecraft:warped_roots
+      N: minecraft:netherrack
+    category: building
+    result:
+      id: minecraft:warped_nylium
+      count: 1
+  rmf:water_barrel:
+    type: shaped
+    pattern:
+      - 'S S'
+      - 'SBS'
+      - 'SSS'
+    ingredients:
+      S: '#minecraft:wooden_slabs'
+      B: minecraft:water_bucket
+    category: misc
+    result:
+      id: rmf:water_barrel
+      count: 3
+  rmf:white_chocolate:
+    type: shaped
+    pattern:
+      - 'CSC'
+      - ' S '
+    ingredients:
+      C: minecraft:cocoa_beans
+      S: minecraft:sugar
+    category: misc
+    group: 'chocolate bars'
+    result:
+      id: rmf:white_chocolate
+      count: 3
+  rmf:wooden_shears:
+    type: shaped
+    pattern:
+      - ' W'
+      - 'W '
+    ingredients:
+      W: '#minecraft:logs'
+    category: equipment
+    result:
+      id: rmf:wooden_shears
+      count: 1
+  rmf:yogurt:
+    type: shaped
+    pattern:
+      - ' T '
+      - 'BMB'
+      - ' B '
+    ingredients:
+      T: [minecraft:sweet_berries, minecraft:glow_berries]
+      B: minecraft:glass_bottle
+      M: [rmf:milk_barrel, minecraft:milk_bucket]
+    category: misc
+    result:
+      id: rmf:yogurt
+      count: 3
