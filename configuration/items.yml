@@ -2,6 +2,18 @@
 # Auto-generated from data pack recipes
 
 items:
+  rmf:cottage_cheese:
+    material: angler_pottery_sherd
+    model: rmf:item/cottage_cheese
+    data:
+      item_name: '<lang:item.rmf.cottage_cheese>'
+      lore:
+        - '<blue>Reg''s More Foods'
+      food:
+        nutrition: 4
+        saturation: 3.6
+      components:
+        minecraft:consumable: {}
   rmf:apple_pie:
     material: cookie
     model: rmf:item/apple_pie
@@ -44,14 +56,6 @@ items:
         saturation: 9
       components:
         minecraft:consumable: {}
-  rmf:baking_pan:
-    material: wooden_pickaxe
-    model: rmf:item/baking_pan_inventory
-    data:
-      item_name: '<lang:item.rmf.baking_pan>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:beef_burger:
     material: firework_star
     model: rmf:item/beef_burger
@@ -77,14 +81,6 @@ items:
         can_always_eat: true
       components:
         minecraft:consumable: {}
-  rmf:biomass:
-    material: wooden_sword
-    model: rmf:item/biomass
-    data:
-      item_name: '<lang:item.rmf.biomass>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 64
   rmf:black_snow_cone:
     material: firework_star
     model: rmf:item/snow_cone_black
@@ -339,22 +335,6 @@ items:
         saturation: 6
       components:
         minecraft:consumable: {}
-  rmf:chef_apron:
-    material: firework_star
-    model: rmf:item/chef_apron
-    data:
-      item_name: '<lang:item.rmf.chef_apron>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
-  rmf:chef_hat:
-    material: firework_star
-    model: rmf:item/chef_hat
-    data:
-      item_name: '<lang:item.rmf.chef_hat>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:chicken_burger:
     material: firework_star
     model: rmf:item/chicken_burger
@@ -474,13 +454,6 @@ items:
         can_always_eat: true
       components:
         minecraft:consumable: {}
-  rmf:chocolate_milk:
-    material: firework_star
-    model: rmf:item/chocolate_milk
-    data:
-      item_name: '<lang:item.rmf.chocolate_milk>'
-      lore:
-        - '<blue>Reg''s More Foods'
   rmf:churro:
     material: firework_star
     model: rmf:item/churro
@@ -495,14 +468,6 @@ items:
         minecraft:consumable: {}
     settings:
       consume_replacement: firework_star
-  rmf:cleaver:
-    material: stone_sword
-    model: rmf:item/cleaver
-    data:
-      item_name: '<lang:item.rmf.cleaver>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:cocoa_cookie:
     material: cookie
     model: rmf:item/cocoa_cookie
@@ -516,14 +481,6 @@ items:
         can_always_eat: true
       components:
         minecraft:consumable: {}
-  rmf:cookbook:
-    material: firework_star
-    model: rmf:item/cookbook
-    data:
-      item_name: '<lang:item.rmf.cookbook>'
-      lore:
-        - '<gray><!i>5th <lang:item.rmf.cookbook_edition>'
-        - '<blue>Reg''s More Foods'
   rmf:cooked_chicken_wing:
     material: firework_star
     model: rmf:item/cooked_chicken_wing
@@ -537,14 +494,6 @@ items:
         can_always_eat: true
       components:
         minecraft:consumable: {}
-  rmf:cooking_pot:
-    material: firework_star
-    model: rmf:item/cooking_pot
-    data:
-      item_name: '<lang:item.rmf.cooking_pot>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:corn_dog:
     material: firework_star
     model: rmf:item/corn_dog
@@ -559,18 +508,6 @@ items:
         minecraft:consumable: {}
     settings:
       consume_replacement: stick
-  rmf:cottage_cheese:
-    material: angler_pottery_sherd
-    model: rmf:item/cottage_cheese
-    data:
-      item_name: '<lang:item.rmf.cottage_cheese>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      food:
-        nutrition: 4
-        saturation: 3.6
-      components:
-        minecraft:consumable: {}
   rmf:cracker:
     material: firework_star
     model: rmf:item/cracker
@@ -596,14 +533,6 @@ items:
         saturation: 8.5
       components:
         minecraft:consumable: {}
-  rmf:crowbar:
-    material: iron_sword
-    model: rmf:item/crowbar
-    data:
-      item_name: '<lang:item.rmf.crowbar>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:cupcake:
     material: firework_star
     model: rmf:item/cupcake
@@ -664,14 +593,6 @@ items:
         can_always_eat: true
       components:
         minecraft:consumable: {}
-  rmf:cutting_board:
-    material: firework_star
-    model: rmf:item/cutting_board
-    data:
-      item_name: '<lang:item.rmf.cutting_board>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:dark_chocolate:
     material: firework_star
     model: rmf:item/chocolate_bar_dark
@@ -708,21 +629,6 @@ items:
           potion_effect: minecraft:resistance
           duration: 2400
           amplifier: 0
-  rmf:diamond_shears:
-    material: wooden_sword
-    model: rmf:item/diamond_shears
-    data:
-      item_name: '<lang:item.rmf.diamond_shears>'
-      lore:
-        - '<blue>Reg''s More Foods'
-  rmf:display_glass_bottle:
-    material: firework_star
-    model: rmf:item/display_glass_bottle
-    data:
-      item_name: '<lang:item.rmf.display_glass_bottle>'
-      lore:
-        - '<gray><!i><lang:item.rmf.decor_tooltip>'
-        - '<blue>Reg''s More Foods'
   rmf:dog_food:
     material: rotten_flesh
     model: rmf:item/dog_food
@@ -900,15 +806,6 @@ items:
         saturation: 9
       components:
         minecraft:consumable: {}
-  rmf:fire_extinguisher:
-    material: firework_star
-    model: rmf:item/fire_extinguisher
-    data:
-      item_name: '<lang:item.rmf.fire_extinguisher>'
-      lore:
-        - '<gray><!i><lang:item.rmf.decor_tooltip>'
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:fish_and_chips:
     material: firework_star
     model: rmf:item/fish_and_chips
@@ -1045,15 +942,7 @@ items:
       components:
         minecraft:consumable: {}
     settings:
-      consume_replacement: glass_bottle
-  rmf:frying_pan:
-    material: wooden_pickaxe
-    model: rmf:item/frying_pan_inventory
-    data:
-      item_name: '<lang:item.rmf.frying_pan>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
+      consume_replacement: glass_bottlee
   rmf:garlic_bread:
     material: firework_star
     model: rmf:item/garlic_bread
@@ -1066,14 +955,6 @@ items:
         saturation: 8
       components:
         minecraft:consumable: {}
-  rmf:glass_item_frame:
-    material: item_frame
-    model: rmf:item/glass_item_frame
-    data:
-      item_name: '<lang:item.rmf.glass_item_frame>'
-      lore:
-        - '<gray><!i><lang:item.rmf.decor_tooltip>'
-        - '<blue>Reg''s More Foods'
   rmf:glazed_donut:
     material: firework_star
     model: rmf:item/glazed_donut
@@ -1169,31 +1050,6 @@ items:
           potion_effect: minecraft:glowing
           duration: 100
           amplifier: 0
-  rmf:glow_glass_item_frame:
-    material: glow_item_frame
-    model: rmf:item/glow_glass_item_frame
-    data:
-      item_name: '<lang:item.rmf.glow_glass_item_frame>'
-      lore:
-        - '<gray><!i><lang:item.rmf.decor_tooltip>'
-        - '<blue>Reg''s More Foods'
-  rmf:gold_trophy:
-    material: firework_star
-    model: rmf:item/gold_trophy
-    data:
-      item_name: '<lang:item.rmf.gold_trophy>'
-      lore:
-        - '<white><!i><lang:item.rmf.gold_trophy_desc1>'
-        - '<white><!i><lang:item.rmf.gold_trophy_desc2>'
-        - '<blue>Reg''s More Foods'
-  rmf:golden_frying_pan:
-    material: golden_pickaxe
-    model: rmf:item/golden_frying_pan_inventory
-    data:
-      item_name: '<lang:item.rmf.golden_frying_pan>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:granola:
     material: firework_star
     model: rmf:item/granola
@@ -1241,7 +1097,6 @@ items:
         minecraft:consumable: {}
   rmf:herbs:
     material: phantom_membrane
-    model: rmf:item/herbs
     model: rmf:item/herbs
     data:
       item_name: '<lang:item.rmf.herbs>'
@@ -1425,25 +1280,6 @@ items:
         saturation: 8
       components:
         minecraft:consumable: {}
-  rmf:item_crate:
-    material: note_block
-    model: rmf:block/item_crate/empty
-    behavior:
-      type: block_item
-      block: rmf:item_crate
-    data:
-      item_name: '<lang:item.rmf.item_crate>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 64
-  rmf:juicer:
-    material: firework_star
-    model: rmf:item/juicer
-    data:
-      item_name: '<lang:item.rmf.juicer>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:kabob:
     material: firework_star
     model: rmf:item/kabob
@@ -1548,13 +1384,6 @@ items:
         minecraft:consumable: {}
     settings:
       consume_replacement: bowl
-  rmf:marshmallow_stick:
-    material: firework_star
-    model: rmf:item/marshmallow_stick
-    data:
-      item_name: '<lang:item.rmf.marshmallow_stick>'
-      lore:
-        - '<blue>Reg''s More Foods'
   rmf:marshmallows:
     material: firework_star
     model: rmf:item/marshmallows
@@ -1654,14 +1483,6 @@ items:
         minecraft:consumable: {}
     settings:
       consume_replacement: bowl
-  rmf:mixing_bowl:
-    material: firework_star
-    model: rmf:item/mixing_bowl_inventory
-    data:
-      item_name: '<lang:item.rmf.mixing_bowl>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:monster_jerky:
     material: firework_star
     model: rmf:item/monster_jerky
@@ -1699,17 +1520,6 @@ items:
           potion_effect: minecraft:nausea
           duration: 200
           amplifier: 1
-  rmf:mortar_and_pestle:
-    material: note_block
-    model: rmf:block/mortar_and_pestle/oak_model
-    behavior:
-      type: block_item
-      block: rmf:mortar_and_pestle
-    data:
-      item_name: '<lang:item.rmf.mortar_and_pestle>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:mutton_burger:
     material: firework_star
     model: rmf:item/mutton_burger
@@ -1749,14 +1559,6 @@ items:
         minecraft:consumable: {}
     settings:
       consume_replacement: bowl
-  rmf:oat_milk:
-    material: milk_bucket
-    model: rmf:item/oat_milk
-    data:
-      item_name: '<lang:item.rmf.oat_milk>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 64
   rmf:oatmeal:
     material: firework_star
     model: rmf:item/oatmeal
@@ -1853,13 +1655,6 @@ items:
         can_always_eat: true
       components:
         minecraft:consumable: {}
-  rmf:pie_crust:
-    material: firework_star
-    model: rmf:item/pie_crust
-    data:
-      item_name: '<lang:item.rmf.pie_crust>'
-      lore:
-        - '<blue>Reg''s More Foods'
   rmf:pierogi:
     material: firework_star
     model: rmf:item/pierogi
@@ -1936,21 +1731,6 @@ items:
         saturation: 7
       components:
         minecraft:consumable: {}
-  rmf:plate:
-    material: firework_star
-    model: rmf:item/plate
-    data:
-      item_name: '<lang:item.rmf.plate>'
-      lore:
-        - '<gray><!i><lang:item.rmf.decor_tooltip>'
-        - '<blue>Reg''s More Foods'
-  rmf:popcorn_bag:
-    material: firework_star
-    model: rmf:item/popcorn_bag
-    data:
-      item_name: '<lang:item.rmf.popcorn_bag>'
-      lore:
-        - '<blue>Reg''s More Foods'
   rmf:popcorn_bucket:
     material: firework_star
     model: rmf:item/popcorn_bucket
@@ -1980,13 +1760,6 @@ items:
         minecraft:consumable: {}
     settings:
       consume_replacement: bowl
-  rmf:powder_snow_slab:
-    material: snow
-    model: rmf:item/powder_snow_slab
-    data:
-      item_name: '<lang:item.rmf.powder_snow_slab>'
-      lore:
-        - '<blue>Reg''s More Foods'
   rmf:pretzel:
     material: firework_star
     model: rmf:item/pretzel
@@ -2082,16 +1855,6 @@ items:
         minecraft:consumable: {}
     settings:
       consume_replacement: bowl
-  rmf:punnet:
-    material: firework_star
-    model: rmf:item/punnet_inventory
-    data:
-      item_name: '<lang:item.rmf.punnet>'
-      lore:
-        - '<white><!i><lang:item.rmf.punnet.desc1>'
-        - '<white><!i><lang:item.rmf.punnet.desc2>'
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:purple_snow_cone:
     material: firework_star
     model: rmf:item/snow_cone_purple
@@ -2152,20 +1915,6 @@ items:
         can_always_eat: true
       components:
         minecraft:consumable: {}
-  rmf:raw_eggs:
-    material: firework_star
-    model: rmf:item/raw_eggs
-    data:
-      item_name: '<lang:item.rmf.raw_eggs>'
-      lore:
-        - '<blue>Reg''s More Foods'
-  rmf:raw_omelette:
-    material: firework_star
-    model: rmf:item/raw_omelette
-    data:
-      item_name: '<lang:item.rmf.raw_omelette>'
-      lore:
-        - '<blue>Reg''s More Foods'
   rmf:red_snow_cone:
     material: firework_star
     model: rmf:item/snow_cone_red
@@ -2186,24 +1935,6 @@ items:
         - type: potion_effect
           potion_effect: minecraft:speed
           duration: 1200
-          amplifier: 0
-  rmf:ribs:
-    material: firework_star
-    model: rmf:item/ribs
-    data:
-      item_name: '<lang:item.rmf.ribs>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      food:
-        nutrition: 3
-        saturation: 2.3
-      components:
-        minecraft:consumable: {}
-    events:
-      consume:
-        - type: potion_effect
-          potion_effect: minecraft:hunger
-          duration: 600
           amplifier: 0
   rmf:rice:
     material: field_masoned_banner_pattern
@@ -2251,13 +1982,6 @@ items:
         saturation: 5
       components:
         minecraft:consumable: {}
-  rmf:rotten_tomato:
-    material: snowball
-    model: rmf:item/rotten_tomato
-    data:
-      item_name: '<lang:item.rmf.rotten_tomato>'
-      lore:
-        - '<blue>Reg''s More Foods'
   rmf:salad:
     material: firework_star
     model: rmf:item/salad
@@ -2280,22 +2004,6 @@ items:
       item_name: '<lang:item.rmf.salt>'
       lore:
         - '<blue>Reg''s More Foods'
-  rmf:salt_and_seasoning:
-    material: firework_star
-    model: rmf:item/salt_and_seasoning
-    data:
-      item_name: '<lang:item.rmf.salt_and_seasoning>'
-      lore:
-        - '<gray><!i><lang:item.rmf.decor_tooltip>'
-        - '<blue>Reg''s More Foods'
-  rmf:scythe:
-    material: wooden_sword
-    model: rmf:item/scythe
-    data:
-      item_name: '<lang:item.rmf.scythe>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:seasoning:
     material: skull_banner_pattern
     model: rmf:item/seasoning
@@ -2304,19 +2012,11 @@ items:
       lore:
         - '<blue>Reg''s More Foods'
       max_stack_size: 64
-  rmf:shaker_cup:
-    material: firework_star
-    model: rmf:item/shaker_cup
-    data:
-      item_name: '<lang:item.rmf.shaker_cup>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:shaped_dough:
     material: firework_star
-    model: rmf:item/dough_shapeless
+    model: rmf:item/dough
     data:
-      item_name: '<lang:item.rmf.dough_berry_cookie>'
+      item_name: '<lang:item.rmf.dough>'
       lore:
         - '<blue>Reg''s More Foods'
   rmf:shepard_pie:
@@ -2343,14 +2043,6 @@ items:
         saturation: 7
       components:
         minecraft:consumable: {}
-  rmf:soy_milk:
-    material: milk_bucket
-    model: rmf:item/soy_milk
-    data:
-      item_name: '<lang:item.rmf.soy_milk>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 64
   rmf:spaghetti:
     material: firework_star
     model: rmf:item/spaghetti
@@ -2404,14 +2096,6 @@ items:
         minecraft:consumable: {}
     settings:
       consume_replacement: bowl
-  rmf:straw_hat:
-    material: firework_star
-    model: rmf:item/straw_hat
-    data:
-      item_name: '<lang:item.rmf.straw_hat>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      max_stack_size: 1
   rmf:strawberry:
     material: cookie
     model: rmf:item/strawberry
@@ -2588,21 +2272,6 @@ items:
         minecraft:consumable: {}
     settings:
       consume_replacement: bowl
-  rmf:triple_display_glass_bottle:
-    material: firework_star
-    model: rmf:item/triple_display_glass_bottle
-    data:
-      item_name: '<lang:item.rmf.triple_display_glass_bottle>'
-      lore:
-        - '<gray><!i><lang:item.rmf.decor_tooltip>'
-        - '<blue>Reg''s More Foods'
-  rmf:uncooked_egg_roll:
-    material: firework_star
-    model: rmf:item/uncooked_egg_roll
-    data:
-      item_name: '<lang:item.rmf.uncooked_egg_roll>'
-      lore:
-        - '<blue>Reg''s More Foods'
   rmf:veg_burrito:
     material: firework_star
     model: rmf:item/veg_burrito
@@ -2680,13 +2349,6 @@ items:
         saturation: 4
       components:
         minecraft:consumable: {}
-  rmf:vinegar:
-    material: danger_pottery_sherd
-    model: rmf:block/item_crate/vinegar
-    data:
-      item_name: '<lang:item.rmf.vinegar>'
-      lore:
-        - '<blue>Reg''s More Foods'
   rmf:vegetable_oil:
     material: guster_banner_pattern
     model: rmf:item/vegetable_oil
@@ -2767,13 +2429,6 @@ items:
           potion_effect: minecraft:speed
           duration: 1200
           amplifier: 0
-  rmf:wooden_shears:
-    material: wooden_sword
-    model: rmf:item/wooden_shears
-    data:
-      item_name: '<lang:item.rmf.wooden_shears>'
-      lore:
-        - '<blue>Reg''s More Foods'
   rmf:yellow_snow_cone:
     material: firework_star
     model: rmf:item/snow_cone_yellow
@@ -2833,21 +2488,3 @@ items:
           potion_effect: minecraft:hunger
           duration: 300
           amplifier: 0
-
-  rmf:fruitcake:
-    material: cookie
-    model: rmf:item/fruitcake
-    data:
-      item_name: '<lang:item.rmf.fruitcake>'
-      lore:
-        - '<blue>Reg''s More Foods'
-      food:
-        nutrition: 8
-        saturation: 9
-  rmf:unbaked_fruitcake:
-    material: cookie
-    model: rmf:item/unbaked_fruitcake
-    data:
-      item_name: '<lang:item.rmf.unbaked_fruitcake>'
-      lore:
-        - '<blue>Reg''s More Foods'

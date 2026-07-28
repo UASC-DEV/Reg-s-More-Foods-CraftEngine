@@ -2,6 +2,19 @@
 # Auto-generated from data pack
 
 recipes:
+  rmf:shaped_dough:
+    type: shaped
+    pattern:
+      - 'WWW'
+      - 'WBW'
+      - 'WWW'
+    ingredients:
+      W: minecraft:wheat
+      B: [rmf:water_barrel, minecraft:water_bucket]
+    category: misc
+    result:
+      id: rmf:shaped_dough
+      count: 16
   rmf:apple_pie:
     type: shapeless
     ingredients:
@@ -26,20 +39,6 @@ recipes:
     result:
       id: rmf:baguette
       count: 1
-  rmf:baking_pan:
-    type: shaped
-    pattern:
-      - 'NCC'
-      - 'NCC'
-      - 'LNN'
-    ingredients:
-      N: minecraft:nether_brick
-      C: minecraft:copper_ingot
-      L: minecraft:leather
-    category: equipment
-    result:
-      id: rmf:baking_pan
-      count: 1
   rmf:beef_burger:
     type: shapeless
     ingredients:
@@ -63,27 +62,6 @@ recipes:
     result:
       id: rmf:berry_cookie
       count: 8
-  rmf:berry_cookie_dough:
-    type: shapeless
-    ingredients:
-      - rmf:shaped_dough
-      - minecraft:sweet_berries
-    category: misc
-    result:
-      id: rmf:shaped_dough
-      count: 16
-  rmf:biomass:
-    type: shaped
-    pattern:
-      - 'AA'
-      - 'AB'
-    ingredients:
-      A: [rmf:rice, rmf:pasta, rmf:lettuce, minecraft:bone_meal]
-      B: [minecraft:leaf_litter, rmf:lettuce]
-    category: misc
-    result:
-      id: rmf:biomass
-      count: 1
   rmf:blackberry:
     type: shapeless
     ingredients:
@@ -341,31 +319,6 @@ recipes:
     result:
       id: rmf:cheesecake
       count: 3
-  rmf:chef_apron:
-    type: shaped
-    pattern:
-      - 'WWW'
-      - 'SWS'
-      - 'W W'
-    ingredients:
-      W: '#minecraft:wool'
-      S: minecraft:string
-    category: equipment
-    result:
-      id: rmf:chef_apron
-      count: 1
-  rmf:chef_hat:
-    type: shaped
-    pattern:
-      - 'WWW'
-      - 'WLW'
-    ingredients:
-      W: '#minecraft:wool'
-      L: minecraft:leather_helmet
-    category: equipment
-    result:
-      id: rmf:chef_hat
-      count: 1
   rmf:chicken_burger:
     type: shapeless
     ingredients:
@@ -501,17 +454,6 @@ recipes:
     result:
       id: rmf:chocolate_ice_cream
       count: 3
-  rmf:chocolate_milk:
-    type: shapeless
-    ingredients:
-      - minecraft:cocoa_beans
-      - minecraft:cocoa_beans
-      - minecraft:cocoa_beans
-      - [rmf:milk_barrel, minecraft:milk_bucket]
-    category: misc
-    result:
-      id: rmf:chocolate_milk
-      count: 1
   rmf:chocolate_pretzel:
     type: shaped
     pattern:
@@ -556,19 +498,6 @@ recipes:
     result:
       id: rmf:churro
       count: 1
-  rmf:cleaver:
-    type: shaped
-    pattern:
-      - ' II'
-      - ' II'
-      - 'S  '
-    ingredients:
-      I: minecraft:iron_ingot
-      S: minecraft:stick
-    category: equipment
-    result:
-      id: rmf:cleaver
-      count: 1
   rmf:cocoa_cookie:
     type: shaped
     pattern:
@@ -580,38 +509,6 @@ recipes:
     result:
       id: rmf:cocoa_cookie
       count: 8
-  rmf:cocoa_cookie_dough:
-    type: shapeless
-    ingredients:
-      - rmf:shaped_dough
-      - minecraft:cocoa_beans
-      - minecraft:cocoa_beans
-    category: misc
-    result:
-      id: rmf:shaped_dough
-      count: 16
-  rmf:cookie_dough:
-    type: shapeless
-    ingredients:
-      - rmf:shaped_dough
-      - minecraft:cocoa_beans
-    category: misc
-    result:
-      id: rmf:shaped_dough
-      count: 16
-  rmf:cooking_pot:
-    type: shaped
-    pattern:
-      - 'LCL'
-      - ' S '
-    ingredients:
-      L: minecraft:leather
-      C: minecraft:cauldron
-      S: [minecraft:smooth_stone_slab, minecraft:polished_blackstone_slab]
-    category: misc
-    result:
-      id: rmf:cooking_pot
-      count: 1
   rmf:corn_dog:
     type: shaped
     pattern:
@@ -646,12 +543,11 @@ recipes:
     type: shaped
     pattern:
       - ' Y '
-      - 'VSV'
+      - ' S '
       - 'MMM'
     ingredients:
       Y: minecraft:yellow_dye
       M: [rmf:milk_barrel, minecraft:milk_bucket]
-      V: rmf:vinegar
       S: rmf:seasoning
     category: misc
     result:
@@ -712,19 +608,6 @@ recipes:
     result:
       id: rmf:croissant
       count: 1
-  rmf:crowbar:
-    type: shaped
-    pattern:
-      - '  I'
-      - ' L '
-      - 'I  '
-    ingredients:
-      I: minecraft:iron_ingot
-      L: minecraft:leather
-    category: equipment
-    result:
-      id: rmf:crowbar
-      count: 1
   rmf:cupcake:
     type: shaped
     pattern:
@@ -781,21 +664,6 @@ recipes:
     result:
       id: rmf:cut_potatoes
       count: 3
-  rmf:cutting_board:
-    type: shaped
-    pattern:
-      - ' DI'
-      - ' SI'
-      - 'W  '
-    ingredients:
-      D: minecraft:diamond
-      I: minecraft:iron_ingot
-      S: minecraft:stick
-      W: '#minecraft:wooden_slabs'
-    category: equipment
-    result:
-      id: rmf:cutting_board
-      count: 1
   rmf:dark_chocolate:
     type: shaped
     pattern:
@@ -822,26 +690,6 @@ recipes:
     group: 'apples'
     result:
       id: rmf:diamond_apple
-      count: 1
-  rmf:diamond_shears:
-    type: shaped
-    pattern:
-      - ' D'
-      - 'D '
-    ingredients:
-      D: minecraft:diamond
-    category: equipment
-    result:
-      id: rmf:diamond_shears
-      count: 1
-  rmf:display_glass_bottle:
-    type: shapeless
-    ingredients:
-      - minecraft:item_frame
-      - minecraft:glass_bottle
-    category: misc
-    result:
-      id: rmf:display_glass_bottle
       count: 1
   rmf:dog_food:
     type: shapeless
@@ -994,23 +842,6 @@ recipes:
     result:
       id: rmf:fillet_burger
       count: 1
-  rmf:fire_extinguisher:
-    type: shaped
-    pattern:
-      - 'DIL'
-      - 'RBR'
-      - 'RSR'
-    ingredients:
-      D: minecraft:dispenser
-      I: minecraft:iron_ingot
-      L: minecraft:lever
-      R: minecraft:red_dye
-      B: minecraft:bucket
-      S: minecraft:smooth_stone_slab
-    category: misc
-    result:
-      id: rmf:fire_extinguisher
-      count: 1
   rmf:fish_and_chips:
     type: shapeless
     ingredients:
@@ -1086,20 +917,6 @@ recipes:
     result:
       id: rmf:fruit_punch
       count: 3
-  rmf:frying_pan:
-    type: shaped
-    pattern:
-      - ' II'
-      - ' II'
-      - 'L  '
-    ingredients:
-      I: minecraft:iron_ingot
-      L: minecraft:leather
-    category: equipment
-    group: 'frying pan'
-    result:
-      id: rmf:frying_pan
-      count: 1
   rmf:garlic_bread:
     type: shapeless
     ingredients:
@@ -1109,15 +926,6 @@ recipes:
     category: misc
     result:
       id: rmf:garlic_bread
-      count: 1
-  rmf:glass_item_frame:
-    type: shapeless
-    ingredients:
-      - minecraft:item_frame
-      - minecraft:glass_pane
-    category: misc
-    result:
-      id: rmf:glass_item_frame
       count: 1
   rmf:glazed_donut:
     type: shaped
@@ -1159,15 +967,6 @@ recipes:
     result:
       id: rmf:glow_berry_cookie
       count: 8
-  rmf:glow_berry_cookie_dough:
-    type: shapeless
-    ingredients:
-      - rmf:shaped_dough
-      - minecraft:glow_berries
-    category: misc
-    result:
-      id: rmf:shaped_dough
-      count: 16
   rmf:glow_berry_muffin:
     type: shaped
     pattern:
@@ -1234,42 +1033,6 @@ recipes:
     result:
       id: rmf:glow_filled_donut
       count: 3
-  rmf:glow_glass_item_frame:
-    type: shapeless
-    ingredients:
-      - minecraft:glow_item_frame
-      - minecraft:glass_pane
-    category: misc
-    result:
-      id: rmf:glow_glass_item_frame
-      count: 1
-  rmf:gold_trophy:
-    type: shaped
-    pattern:
-      - 'G G'
-      - 'GGG'
-      - ' S '
-    ingredients:
-      G: minecraft:gold_block
-      S: minecraft:smooth_stone_slab
-    category: equipment
-    result:
-      id: rmf:gold_trophy
-      count: 1
-  rmf:golden_frying_pan:
-    type: shaped
-    pattern:
-      - ' GG'
-      - ' GG'
-      - 'L  '
-    ingredients:
-      G: minecraft:gold_ingot
-      L: minecraft:leather
-    category: equipment
-    group: 'frying pan'
-    result:
-      id: rmf:golden_frying_pan
-      count: 1
   rmf:granola:
     type: shaped
     pattern:
@@ -1332,15 +1095,6 @@ recipes:
     result:
       id: rmf:honey_cookie
       count: 8
-  rmf:honey_cookie_dough:
-    type: shapeless
-    ingredients:
-      - rmf:shaped_dough
-      - minecraft:honeycomb
-    category: misc
-    result:
-      id: rmf:shaped_dough
-      count: 16
   rmf:honeybun:
     type: shaped
     pattern:
@@ -1465,32 +1219,6 @@ recipes:
     result:
       id: rmf:impossible_burger
       count: 1
-  rmf:item_crate:
-    type: shaped
-    pattern:
-      - 'WSW'
-      - 'S S'
-      - 'WSW'
-    ingredients:
-      W: '#minecraft:planks'
-      S: minecraft:stick
-    category: misc
-    result:
-      id: rmf:item_crate
-      count: 3
-  rmf:juicer:
-    type: shaped
-    pattern:
-      - ' S '
-      - 'SPS'
-      - ' S '
-    ingredients:
-      S: [minecraft:stone, minecraft:granite, minecraft:andesite, minecraft:diorite, minecraft:blackstone]
-      P: minecraft:stone_pressure_plate
-    category: equipment
-    result:
-      id: rmf:juicer
-      count: 1
   rmf:kabob:
     type: shaped
     pattern:
@@ -1544,18 +1272,6 @@ recipes:
     category: misc
     result:
       id: rmf:mac_and_cheese
-      count: 1
-  rmf:marshmallow_stick:
-    type: shapeless
-    ingredients:
-      - '#minecraft:eggs'
-      - [rmf:water_barrel, minecraft:water_bucket]
-      - [minecraft:sugar, minecraft:honey_bottle]
-      - minecraft:stick
-    category: misc
-    group: 'marshmallow'
-    result:
-      id: rmf:marshmallow_stick
       count: 1
   rmf:marshmallows:
     type: shapeless
@@ -1716,18 +1432,6 @@ recipes:
     result:
       id: rmf:miso_soup
       count: 1
-  rmf:mixing_bowl:
-    type: shaped
-    pattern:
-      - 'WBW'
-      - 'WWW'
-    ingredients:
-      W: '#minecraft:planks'
-      B: minecraft:bowl
-    category: equipment
-    result:
-      id: rmf:mixing_bowl
-      count: 1
   rmf:monster_jerky:
     type: shapeless
     ingredients:
@@ -1751,212 +1455,6 @@ recipes:
     category: misc
     result:
       id: rmf:monster_mash
-      count: 1
-  rmf:mortar_and_pestle_acacia:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:acacia_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_bamboo:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:bamboo_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_birch:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:birch_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_brick:
-    type: shaped
-    pattern:
-      - 'BSB'
-      - ' B '
-    ingredients:
-      S: minecraft:stick
-      B: minecraft:brick
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_cherry:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:cherry_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_crimson:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:crimson_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_dark_oak:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:dark_oak_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_jungle:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:jungle_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_mangrove:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:mangrove_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_oak:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:oak_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_pale_oak:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:pale_oak_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_spruce:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:spruce_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_stone:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - ' S '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
-      count: 1
-  rmf:mortar_and_pestle_warped:
-    type: shaped
-    pattern:
-      - 'SsS'
-      - 'WSW'
-      - ' W '
-    ingredients:
-      S: minecraft:stone
-      s: minecraft:stick
-      W: minecraft:warped_planks
-    category: equipment
-    group: 'mortar_and_pestle'
-    result:
-      id: rmf:mortar_and_pestle
       count: 1
   rmf:mutton_burger:
     type: shaped
@@ -2018,23 +1516,6 @@ recipes:
     category: misc
     result:
       id: rmf:nether_wart_soup
-      count: 1
-  rmf:oat_milk:
-    type: shaped
-    pattern:
-      - 'HHH'
-      - 'WPV'
-      - 'SBS'
-    ingredients:
-      H: minecraft:wheat
-      W: [rmf:water_barrel, minecraft:water_bucket]
-      P: minecraft:paper
-      V: rmf:vegetable_oil
-      B: minecraft:bucket
-      S: rmf:seasoning
-    category: misc
-    result:
-      id: rmf:oat_milk
       count: 1
   rmf:oatmeal:
     type: shaped
@@ -2195,28 +1676,6 @@ recipes:
     result:
       id: rmf:plain_muffin
       count: 2
-  rmf:plate:
-    type: shaped
-    pattern:
-      - 'QQQ'
-    ingredients:
-      Q: minecraft:quartz
-    category: misc
-    result:
-      id: rmf:plate
-      count: 3
-  rmf:popcorn_bag:
-    type: shaped
-    pattern:
-      - 'P P'
-      - 'P P'
-      - ' P '
-    ingredients:
-      P: minecraft:paper
-    category: misc
-    result:
-      id: rmf:popcorn_bag
-      count: 3
   rmf:popcorn_bucket:
     type: shaped
     pattern:
@@ -2254,14 +1713,6 @@ recipes:
     result:
       id: minecraft:powder_snow_bucket
       count: 1
-  rmf:powder_snow_slab:
-    type: shapeless
-    ingredients:
-      - minecraft:powder_snow_bucket
-    category: misc
-    result:
-      id: rmf:powder_snow_slab
-      count: 2
   rmf:pretzel:
     type: shaped
     pattern:
@@ -2301,18 +1752,6 @@ recipes:
     category: misc
     result:
       id: rmf:pumpkin_soup
-      count: 1
-  rmf:punnet:
-    type: shaped
-    pattern:
-      - 'S S'
-      - 'S S'
-      - 'SSS'
-    ingredients:
-      S: minecraft:stick
-    category: equipment
-    result:
-      id: rmf:punnet
       count: 1
   rmf:quesadilla:
     type: shaped
@@ -2384,48 +1823,6 @@ recipes:
     result:
       id: rmf:raspberry
       count: 1
-  rmf:raw_eggs:
-    type: shapeless
-    ingredients:
-      - '#minecraft:eggs'
-      - '#minecraft:eggs'
-      - rmf:salt
-      - minecraft:bowl
-    category: misc
-    result:
-      id: rmf:raw_eggs
-      count: 1
-  rmf:raw_omelette:
-    type: shaped
-    pattern:
-      - ' S '
-      - 'EFE'
-      - ' B '
-    ingredients:
-      S: rmf:seasoning
-      E: '#minecraft:eggs'
-      F: [minecraft:beef, minecraft:chicken, minecraft:mutton, minecraft:porkchop, minecraft:rabbit, minecraft:cod, minecraft:salmon, minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:potato, minecraft:poisonous_potato, minecraft:glow_berries, minecraft:brewer_pottery_sherd, minecraft:angler_pottery_sherd, minecraft:brown_mushroom, minecraft:red_mushroom]
-      B: minecraft:bowl
-    category: misc
-    result:
-      id: rmf:raw_omelette
-      count: 1
-  rmf:ribs:
-    type: shaped
-    pattern:
-      - ' V '
-      - 'SMH'
-      - ' U '
-    ingredients:
-      V: rmf:vinegar
-      M: [minecraft:porkchop, minecraft:beef]
-      S: rmf:salt
-      H: rmf:herbs
-      U: minecraft:mushroom_stew
-    category: misc
-    result:
-      id: rmf:ribs
-      count: 2
   rmf:rice:
     type: shaped
     pattern:
@@ -2464,19 +1861,6 @@ recipes:
     result:
       id: rmf:rice_cake
       count: 3
-  rmf:rotten_tomato:
-    type: shaped
-    pattern:
-      - 'TR'
-      - 'RV'
-    ingredients:
-      T: minecraft:beetroot
-      R: [minecraft:rotten_flesh, minecraft:spider_eye]
-      V: rmf:vinegar
-    category: misc
-    result:
-      id: rmf:rotten_tomato
-      count: 1
   rmf:salad:
     type: shapeless
     ingredients:
@@ -2487,31 +1871,6 @@ recipes:
     category: misc
     result:
       id: rmf:salad
-      count: 1
-  rmf:salt_and_seasoning:
-    type: shaped
-    pattern:
-      - 'SIs'
-    ingredients:
-      S: rmf:salt
-      I: minecraft:item_frame
-      s: rmf:seasoning
-    category: misc
-    result:
-      id: rmf:salt_and_seasoning
-      count: 1
-  rmf:scythe:
-    type: shaped
-    pattern:
-      - 'III'
-      - 'IS '
-      - 'S  '
-    ingredients:
-      I: minecraft:iron_ingot
-      S: minecraft:stick
-    category: equipment
-    result:
-      id: rmf:scythe
       count: 1
   rmf:seasoning:
     type: shaped
@@ -2527,19 +1886,6 @@ recipes:
     category: misc
     result:
       id: rmf:seasoning
-      count: 1
-  rmf:shaker_cup:
-    type: shaped
-    pattern:
-      - 'I I'
-      - 'IGI'
-      - ' I '
-    ingredients:
-      I: minecraft:iron_ingot
-      G: minecraft:glass_bottle
-    category: equipment
-    result:
-      id: rmf:shaker_cup
       count: 1
   rmf:shepard_pie:
     type: shaped
@@ -2734,22 +2080,6 @@ recipes:
     result:
       id: rmf:yellow_snow_cone
       count: 3
-  rmf:soy_milk:
-    type: shaped
-    pattern:
-      - 'SSS'
-      - 'WPV'
-      - ' B '
-    ingredients:
-      S: minecraft:wheat_seeds
-      W: [rmf:water_barrel, minecraft:water_bucket]
-      P: minecraft:paper
-      V: rmf:vegetable_oil
-      B: minecraft:bucket
-    category: misc
-    result:
-      id: rmf:soy_milk
-      count: 1
   rmf:spaghetti:
     type: shaped
     pattern:
@@ -2798,18 +2128,6 @@ recipes:
     category: misc
     result:
       id: rmf:stock
-      count: 1
-  rmf:straw_hat:
-    type: shaped
-    pattern:
-      - 'WHW'
-      - 'W W'
-    ingredients:
-      W: minecraft:wheat
-      H: minecraft:hay_block
-    category: equipment
-    result:
-      id: rmf:straw_hat
       count: 1
   rmf:strawberry:
     type: shapeless
@@ -3013,33 +2331,6 @@ recipes:
     result:
       id: rmf:tomato_soup
       count: 1
-  rmf:triple_display_glass_bottle:
-    type: shapeless
-    ingredients:
-      - minecraft:item_frame
-      - minecraft:glass_bottle
-      - minecraft:glass_bottle
-      - minecraft:glass_bottle
-    category: misc
-    result:
-      id: rmf:triple_display_glass_bottle
-      count: 1
-  rmf:uncooked_egg_roll:
-    type: shaped
-    pattern:
-      - ' S '
-      - 'PDE'
-      - ' C '
-    ingredients:
-      S: rmf:seasoning
-      P: [minecraft:porkchop, minecraft:chicken]
-      D: rmf:shaped_dough
-      E: '#minecraft:eggs'
-      C: minecraft:carrot
-    category: misc
-    result:
-      id: rmf:uncooked_egg_roll
-      count: 3
   rmf:veg_burrito:
     type: shaped
     pattern:
@@ -3275,17 +2566,6 @@ recipes:
     result:
       id: rmf:white_chocolate
       count: 3
-  rmf:wooden_shears:
-    type: shaped
-    pattern:
-      - ' W'
-      - 'W '
-    ingredients:
-      W: '#minecraft:logs'
-    category: equipment
-    result:
-      id: rmf:wooden_shears
-      count: 1
   rmf:yogurt:
     type: shaped
     pattern:
@@ -3300,3 +2580,6 @@ recipes:
     result:
       id: rmf:yogurt
       count: 3
+
+
+

@@ -106,14 +106,6 @@ recipes:
     result:
       id: minecraft:bread
       count: 1
-  rmf:smelted_cookbook:
-    type: smelting
-    ingredient: minecraft:writable_book
-    category: food
-    time: 100
-    result:
-      id: rmf:cookbook
-      count: 1
   rmf:smelted_fried_egg:
     type: smelting
     ingredient: minecraft:egg
@@ -324,36 +316,6 @@ recipes:
     result:
       id: rmf:cooked_chicken_wing
       count: 2
-  rmf:cut_dough_baguette:
-    type: stonecutting
-    ingredient: rmf:shaped_dough
-    result:
-      id: rmf:shaped_dough
-      count: 1
-  rmf:cut_dough_croissant:
-    type: stonecutting
-    ingredient: rmf:shaped_dough
-    result:
-      id: rmf:shaped_dough
-      count: 1
-  rmf:cut_dough_muffin:
-    type: stonecutting
-    ingredient: rmf:shaped_dough
-    result:
-      id: rmf:shaped_dough
-      count: 2
-  rmf:cut_dough_nut:
-    type: stonecutting
-    ingredient: rmf:shaped_dough
-    result:
-      id: rmf:shaped_dough
-      count: 2
-  rmf:cut_dough_pretzel:
-    type: stonecutting
-    ingredient: rmf:shaped_dough
-    result:
-      id: rmf:shaped_dough
-      count: 1
   rmf:cut_lettuce:
     type: stonecutting
     ingredient: '#minecraft:leaves'
@@ -371,12 +333,6 @@ recipes:
     ingredient: rmf:shaped_dough
     result:
       id: rmf:pasta
-      count: 1
-  rmf:cut_pie_crust:
-    type: stonecutting
-    ingredient: rmf:shaped_dough
-    result:
-      id: rmf:pie_crust
       count: 1
   rmf:cut_prickly_pear:
     type: stonecutting
@@ -402,3 +358,4 @@ recipes:
     result:
       id: rmf:pumpkin_slice
       count: 4
+
