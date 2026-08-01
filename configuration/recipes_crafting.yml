@@ -722,7 +722,7 @@ recipes:
       - 'MXS'
       - 'WWW'
     ingredients:
-      X: [minecraft:arms_up_pottery_sherd, minecraft:beef, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:cod, minecraft:glow_berries, minecraft:mutton, minecraft:poisonous_potato, minecraft:porkchop, minecraft:potato, minecraft:rabbit, minecraft:salmon, minecraft:sweet_berries]
+      X: [minecraft:beef, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:cod, minecraft:glow_berries, minecraft:mutton, minecraft:porkchop, minecraft:potato, minecraft:rabbit, minecraft:salmon, minecraft:sweet_berries]
       M: [rmf:milk_barrel, minecraft:milk_bucket]
       S: rmf:seasoning
       W: minecraft:wheat
@@ -738,7 +738,7 @@ recipes:
       - 'MXS'
       - ' W '
     ingredients:
-      X: [minecraft:arms_up_pottery_sherd, minecraft:beef, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:cod, minecraft:glow_berries, minecraft:mutton, minecraft:poisonous_potato, minecraft:porkchop, minecraft:potato, minecraft:rabbit, minecraft:salmon, minecraft:sweet_berries]
+      X: [minecraft:beef, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:cod, minecraft:glow_berries, minecraft:mutton, minecraft:porkchop, minecraft:potato, minecraft:rabbit, minecraft:salmon, minecraft:sweet_berries]
       M: [rmf:milk_barrel, minecraft:milk_bucket]
       S: rmf:seasoning
       W: rmf:shaped_dough
@@ -1227,7 +1227,7 @@ recipes:
       - 'S'
     ingredients:
       X: [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
-      Z: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      Z: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
       S: minecraft:stick
     category: misc
     group: 'kabob'
@@ -1763,7 +1763,7 @@ recipes:
       W: minecraft:wheat
       C: [rmf:cheese, rmf:cottage_cheese]
       M: [minecraft:beef, minecraft:chicken, minecraft:mutton, minecraft:porkchop, minecraft:rabbit, minecraft:cod, minecraft:salmon]
-      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
     category: misc
     group: 'quesadilla'
     result:
@@ -1778,7 +1778,7 @@ recipes:
       W: rmf:shaped_dough
       C: [rmf:cheese, rmf:cottage_cheese]
       M: [minecraft:beef, minecraft:chicken, minecraft:mutton, minecraft:porkchop, minecraft:rabbit, minecraft:cod, minecraft:salmon]
-      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
     category: misc
     group: 'quesadilla'
     result:
@@ -2122,8 +2122,8 @@ recipes:
     type: shapeless
     ingredients:
       - minecraft:bone
-      - [minecraft:beef, minecraft:cod, minecraft:glow_berries, minecraft:poisonous_potato, minecraft:potato, minecraft:salmon, minecraft:sweet_berries, minecraft:arms_up_pottery_sherd, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:mutton, minecraft:porkchop, minecraft:rabbit]
-      - [minecraft:beef, minecraft:cod, minecraft:glow_berries, minecraft:poisonous_potato, minecraft:potato, minecraft:salmon, minecraft:sweet_berries, minecraft:arms_up_pottery_sherd, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:mutton, minecraft:porkchop, minecraft:rabbit]
+      - [minecraft:beef, minecraft:cod, minecraft:glow_berries, minecraft:potato, minecraft:salmon, minecraft:sweet_berries, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:mutton, minecraft:porkchop, minecraft:rabbit]
+      - [minecraft:beef, minecraft:cod, minecraft:glow_berries, minecraft:potato, minecraft:salmon, minecraft:sweet_berries, minecraft:beetroot, minecraft:carrot, minecraft:chicken, minecraft:chorus_fruit, minecraft:mutton, minecraft:porkchop, minecraft:rabbit]
       - minecraft:bowl
     category: misc
     result:
@@ -2144,7 +2144,7 @@ recipes:
     ingredients:
       - minecraft:baked_potato
       - [minecraft:cooked_beef, minecraft:cooked_chicken, minecraft:cooked_mutton, minecraft:cooked_porkchop, minecraft:cooked_rabbit, minecraft:cooked_cod, minecraft:cooked_salmon]
-      - [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      - [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
       - [minecraft:milk_bucket, rmf:milk_barrel]
     category: misc
     result:
@@ -2155,8 +2155,8 @@ recipes:
     ingredients:
       - minecraft:pumpkin
       - [minecraft:red_mushroom, minecraft:brown_mushroom]
-      - [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:potato, minecraft:poisonous_potato, minecraft:glow_berries]
-      - [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:potato, minecraft:poisonous_potato, minecraft:glow_berries]
+      - [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:sweet_berries, minecraft:potato, minecraft:glow_berries]
+      - [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:sweet_berries, minecraft:potato, minecraft:glow_berries]
       - [rmf:rice]
     category: misc
     result:
@@ -2340,7 +2340,7 @@ recipes:
     ingredients:
       W: minecraft:wheat
       C: [rmf:cheese, rmf:cottage_cheese]
-      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
       S: minecraft:mushroom_stew
     category: misc
     group: 'veg_burrito'
@@ -2356,7 +2356,7 @@ recipes:
     ingredients:
       W: rmf:shaped_dough
       C: [rmf:cheese, rmf:cottage_cheese]
-      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
       S: minecraft:mushroom_stew
     category: misc
     group: 'veg_burrito'
@@ -2370,7 +2370,7 @@ recipes:
       - 'Z'
       - 'S'
     ingredients:
-      Z: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      Z: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
       S: minecraft:stick
     category: misc
     group: 'kabob'
@@ -2388,7 +2388,7 @@ recipes:
       Y: minecraft:wheat
       Z: [rmf:cheese, rmf:cottage_cheese]
       Q: '#minecraft:eggs'
-      B: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      B: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
     category: misc
     group: 'veg_pizza'
     result:
@@ -2405,7 +2405,7 @@ recipes:
       Y: rmf:shaped_dough
       Z: [rmf:cheese, rmf:cottage_cheese]
       Q: '#minecraft:eggs'
-      B: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      B: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
     category: misc
     group: 'veg_pizza'
     result:
@@ -2420,7 +2420,7 @@ recipes:
     ingredients:
       C: [rmf:cheese, rmf:cottage_cheese]
       W: minecraft:wheat
-      T: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      T: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
     category: misc
     group: 'taco'
     result:
@@ -2435,7 +2435,7 @@ recipes:
     ingredients:
       C: [rmf:cheese, rmf:cottage_cheese]
       W: rmf:shaped_dough
-      T: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      T: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
     category: misc
     group: 'taco'
     result:
@@ -2507,7 +2507,7 @@ recipes:
     ingredients:
       W: minecraft:wheat
       C: [rmf:cheese, rmf:cottage_cheese]
-      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
     category: misc
     group: 'quesadilla'
     result:
@@ -2521,7 +2521,7 @@ recipes:
     ingredients:
       W: rmf:shaped_dough
       C: [rmf:cheese, rmf:cottage_cheese]
-      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:arms_up_pottery_sherd, minecraft:sweet_berries, minecraft:poisonous_potato, minecraft:glow_berries]
+      V: [minecraft:chorus_fruit, minecraft:carrot, minecraft:beetroot, minecraft:baked_potato, minecraft:sweet_berries, minecraft:glow_berries]
     category: misc
     group: 'quesadilla'
     result:

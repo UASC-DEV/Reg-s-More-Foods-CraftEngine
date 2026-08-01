@@ -466,8 +466,6 @@ items:
         saturation: 8
       components:
         minecraft:consumable: {}
-    settings:
-      consume_replacement: firework_star
   rmf:cocoa_cookie:
     material: cookie
     model: rmf:item/cocoa_cookie
@@ -942,7 +940,7 @@ items:
       components:
         minecraft:consumable: {}
     settings:
-      consume_replacement: glass_bottlee
+      consume_replacement: glass_bottle
   rmf:garlic_bread:
     material: firework_star
     model: rmf:item/garlic_bread
@@ -1293,7 +1291,7 @@ items:
       components:
         minecraft:consumable: {}
     settings:
-      consume_replacement: firework_star
+      consume_replacement: stick
   rmf:lasagna:
     material: firework_star
     model: rmf:item/lasagna
@@ -2311,7 +2309,7 @@ items:
       components:
         minecraft:consumable: {}
     settings:
-      consume_replacement: firework_star
+      consume_replacement: stick
   rmf:veg_pizza_slice:
     material: firework_star
     model: rmf:item/veg_pizza_slice
